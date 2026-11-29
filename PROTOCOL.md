@@ -120,4 +120,27 @@ Disclosure: before this protocol was written, one access check counted the WSPR 
 
 ## 11. Changes
 
-(none yet)
+### Version 1.1 (29 November 2026), from the pilot day only, before any study-day data was downloaded
+
+1. **Sample size.** The pilot day alone had 255,782 crossings with controls (section 7 expected a few thousand over 8 days). No
+   reserve days are needed. The 8 study days stand.
+2. **Decode-rate analysis dropped (section 6, item 6).** A missing spot mostly means the transmitter did not transmit in that
+   slot (WSPR stations transmit in a random ~20% of slots). Without each station's transmit schedule a fade cannot be told
+   from silence, so this outcome cannot be measured cleanly. It is not run.
+3. **Definitions made explicit.** A slot with a target aircraft within 20 km but not a crossing (more than D km away, or at a
+   point outside 2-98% of the path) is neither a crossing nor a clean slot, and is left out. The labelling step reads the
+   (link, time) keys of existing spots so that only those pairs are kept; it never reads SNR, drift or scores.
+4. **Validation checks added (pilot day only, never run on study days):**
+   - *Positive control.* Adding +3 dB to 30% of the crossing spots raised the AUC to 0.537 (95% CI 0.535–0.539), and +1 dB to
+     20% raised it to 0.5043 (0.5027–0.5056). The pipeline detects effects far smaller than the 0.59–0.60 AUC reported by the
+     proponents.
+   - *Geometry.* An independent brute-force recomputation (haversine cross-track, every second) agreed on 40 of 40 sampled
+     crossings (largest distance difference 0.10 km) and 40 of 40 clean slots.
+   - *Null check on the pilot day.* Aircraft times +3 h: AUC 0.4997 (95% CI 0.4979–0.5013), 223,665 placebo crossings.
+   - *Pooling.* Link ids are offset per day (day index × 1,000,000) and the analysis joins scores and labels on text keys,
+     because numeric keys of pooled ids would pass JavaScript's exact-integer range.
+5. **Pilot result, disclosed:** 777 crossings, D = 5 km, S1: AUC 0.5005 (95% CI 0.499–0.502, 1,000 bootstrap resamples),
+   255,782 crossings on 23,745 links. The pilot is excluded from the confirmatory result, as planned.
+6. **Code.** `src/aircraft.js`, `src/score.js`, `src/label.js`, `src/analyze.js` are the confirmatory pipeline; their SHA-256
+   are in `CODE.sha256`, recorded before the study days are downloaded. `src/inject.js` and `src/verify-geometry.js` are the
+   pilot checks.
