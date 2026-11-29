@@ -144,3 +144,12 @@ Disclosure: before this protocol was written, one access check counted the WSPR 
 6. **Code.** `src/aircraft.js`, `src/score.js`, `src/label.js`, `src/analyze.js` are the confirmatory pipeline; their SHA-256
    are in `CODE.sha256`, recorded before the study days are downloaded. `src/inject.js` and `src/verify-geometry.js` are the
    pilot checks.
+
+### Version 1.2 (29 November 2026), during the study-day run, before any study-day result was computed or looked at
+
+1. **Input reading in `src/score.js`.** Study day 2026-11-07 has 8,343,251 WSPR spots (552 MB of text), more than the longest
+   string Node.js can hold, so the frozen scorer stopped with `ERR_STRING_TOO_LONG` on that day. The scorer now decodes the
+   file in pieces cut at line ends instead of in one string. Nothing else changed: the same lines are read in the same order.
+   Re-scoring study day 2026-11-01 with the new reader gave output byte-identical to the frozen code's (`day.scores.tsv` and
+   `day.links.json`), checked with `cmp`. The other seven study days were scored by the v1.1 code and are not re-run.
+   `CODE.sha256` now lists both hashes of `src/score.js`.

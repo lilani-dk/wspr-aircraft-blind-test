@@ -8,11 +8,20 @@ const fs = require('fs'), zlib = require('zlib');
 
 const MIN_SPOTS = 20, WIN = 1800, EXCL = 240, MIN_BASE = 6;
 const [src, prefix] = process.argv.slice(2);
-const text = zlib.gunzipSync(fs.readFileSync(src)).toString('utf8');
+const raw = zlib.gunzipSync(fs.readFileSync(src));
+// v1.2: decode in pieces cut at line ends, because a busy day can pass Node's maximum string length. Same lines, same order.
+function* lines() {
+  for (let p = 0; p < raw.length;) {
+    let e = Math.min(p + (64 << 20), raw.length);
+    if (e < raw.length) e = raw.indexOf(10, e) + 1 || raw.length;
+    yield* raw.toString('utf8', p, e).split('\n');
+    p = e;
+  }
+}
 
 const links = new Map();   // key -> { meta, spots: Map(t -> [snr, drift]) }
 let rows = 0, dupes = 0;
-for (const line of text.split('\n')) {
+for (const line of lines()) {
   if (!line) continue;
   const c = line.split('\t');
   if (c.length < 11) continue;
