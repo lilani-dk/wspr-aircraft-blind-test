@@ -9,3 +9,6 @@ frozen 2026-11-29 04:26:55 UTC
 v1.2 2026-11-29 08:26:45 UTC (only the input reading changed, see PROTOCOL.md section 11, v1.2):
 1778a9073d189a64d43476bdd73725f34d5f3e86a9ef2a33df1da4883004f2f8 *src/score.js
 564eb520298f466c7c66ef94faea10e5b357e0edfb1d064690204a6f2888a938 *PROTOCOL.md
+v1.3 2026-11-29 09:00:38 UTC (only input reading and label storage changed, see PROTOCOL.md section 11, v1.3):
+f1b2376b711fb8686b95f856ce250830c253a29ee3f669c70dff910db4ce57e2 *src/analyze.js
+5f1c3688fb46e5282dcc002ac84abdcc8dc3c6d11b6ba4e7645232d2f1757c4b *PROTOCOL.md

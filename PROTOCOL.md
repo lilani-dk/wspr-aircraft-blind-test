@@ -153,3 +153,11 @@ Disclosure: before this protocol was written, one access check counted the WSPR 
    Re-scoring study day 2026-11-01 with the new reader gave output byte-identical to the frozen code's (`day.scores.tsv` and
    `day.links.json`), checked with `cmp`. The other seven study days were scored by the v1.1 code and are not re-run.
    `CODE.sha256` now lists both hashes of `src/score.js`.
+
+### Version 1.3 (29 November 2026), after pooling, before the confirmatory analysis was run
+
+1. **Input reading and label storage in `src/analyze.js`.** The pooled files (up to 1.19 GB) pass Node.js's maximum string
+   length, and the pooled labels (29,606,546 rows) pass the maximum size of one JavaScript Map (2^24 entries). The analyser now
+   reads files in pieces cut at line ends, and stores labels per link, then per slot. The logic, the rows and their order are
+   unchanged. On the pilot day the new code gave output byte-identical to the frozen v1.1 code for 777/D=5/S1 on the real
+   labels (1,000 resamples) and for widebody/S2 on the +3 h labels (500 resamples), checked with `cmp`.

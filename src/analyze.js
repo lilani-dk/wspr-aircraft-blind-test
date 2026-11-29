@@ -11,14 +11,26 @@ const [linksFile, scoresFile, labelsFile] = process.argv.slice(2);
 const CLS = arg('class', '777'), D = +arg('d', 5), SCORE = arg('score', 'S1'), BOOT = +arg('boot', 10000);
 const NEAR = 20, WIN = 1800, EXCL = 240, MIN_CTRL = 4;
 
+// v1.3: read files in pieces cut at line ends (pooled files pass Node's maximum string length), and keep labels per link, then
+// per slot (one Map holds at most 2^24 entries; the pooled labels have more). Same rows, same values, same order.
+function* lines(file) {
+  const raw = fs.readFileSync(file);
+  for (let p = 0; p < raw.length;) {
+    let e = Math.min(p + (64 << 20), raw.length);
+    if (e < raw.length) e = raw.indexOf(10, e) + 1 || raw.length;
+    yield* raw.toString('utf8', p, e).split('\n');
+    p = e;
+  }
+}
 const links = new Map(JSON.parse(fs.readFileSync(linksFile, 'utf8')).map(l => [l.id, l]));
-const labels = new Map();
-for (const line of fs.readFileSync(labelsFile, 'utf8').split('\n')) {
+const labels = new Map();   // link id text -> Map(slot text -> [d, frac])
+for (const line of lines(labelsFile)) {
   if (!line) continue;
   const c = line.split('\t');
   const d = CLS === '777' ? c[2] : c[4], f = CLS === '777' ? c[3] : c[5];
   if (d === '') continue;
-  labels.set(c[0] + ':' + c[1], [+d, +f]);   // text keys: pooled link ids x 1e10 would pass 2^53
+  let m = labels.get(c[0]); if (!m) labels.set(c[0], m = new Map());
+  m.set(c[1], [+d, +f]);   // text keys: pooled link ids x 1e10 would pass 2^53
 }
 const val = (S1, S2) => {
   switch (SCORE) {
@@ -30,12 +42,12 @@ const val = (S1, S2) => {
 };
 // per link: scored slots [t, value, label: 1 crossing, 0 clean, -1 neither, frac]
 const per = new Map();
-for (const line of fs.readFileSync(scoresFile, 'utf8').split('\n')) {
+for (const line of lines(scoresFile)) {
   if (!line) continue;
   const c = line.split('\t');
   if (c[4] === '') continue;
   const id = +c[0], t = +c[1];
-  const lab = labels.get(c[0] + ':' + c[1]);
+  const lm = labels.get(c[0]), lab = lm && lm.get(c[1]);
   let kind = 0, frac = null;
   if (lab) {
     if (lab[0] <= D && lab[1] >= 0.02 && lab[1] <= 0.98) { kind = 1; frac = lab[1]; }
