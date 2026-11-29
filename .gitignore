@@ -1,0 +1,5 @@
+data/
+*.tar*
+*.tsv
+*.tsv.gz
+node_modules/
