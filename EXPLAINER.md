@@ -1,0 +1,71 @@
+# The WSPR blind test in plain words
+
+A short, non-technical summary of this repository. The full design is in [PROTOCOL.md](PROTOCOL.md) and every number in
+[RESULTS.md](RESULTS.md).
+
+## How the WSPR method is supposed to work
+
+WSPR (Weak Signal Propagation Reporter) is an amateur-radio network. Thousands of stations send weak test signals, and
+receivers log each signal they pick up, every 2 minutes, with its signal-to-noise ratio (SNR) and frequency drift.
+
+Richard Godfrey and co-authors claim that when an aircraft crosses the straight path between a transmitter and a receiver,
+it disturbs the signal, so the logged SNR or drift looks "anomalous". Chain enough of those "trip wires" together and you
+can supposedly track a plane. That is how they place MH370 at 29.128°S 99.934°E.
+
+## What I did
+
+If the method works, it should work for planes whose positions we already know.
+
+- I took **8 days of WSPR data** (October and November 2026). The days were picked at random by a seeded draw.
+- I took the **real ADS-B tracks** of every Boeing 777 above 20,000 ft on those days.
+- Each time a 777 passed within **5 km** of a WSPR path, I compared that path's signal in that 2-minute slot with the same
+  path **5 to 30 minutes before and after**, when no 777 was near it.
+
+That gives **2,062,597 crossings on 186,407 paths**.
+
+## Why "blind" and "pre-registered"
+
+Before downloading any of the study data, I wrote down the method, the days, the scoring and the pass/fail rule, and
+published them with a timestamp. The scoring code never saw where the planes were. So I couldn't tune anything to get the
+answer I wanted, in either direction.
+
+Earlier tests of the method chose their time windows and thresholds after looking at the data, and had no matched
+comparison slots.
+
+## The result
+
+The measure is simple: take a slot with a 777 crossing and a quiet slot on the same path. How often does the crossing slot
+look more anomalous?
+
+| | Share of the time |
+|---|---|
+| Pure chance | 50% |
+| What published detection claims for the method correspond to | about 59–60% |
+| **This test** | **50.11%** (95% range 50.05–50.16%) |
+| Check: all plane times shifted by 3 hours (fake crossings) | 49.97% (chance, so the pipeline isn't biased) |
+
+Nothing changed the result:
+- short or long paths, including over 3,000 km like the MH370 paths;
+- crossings near the ends of the path or in the middle;
+- any radio band;
+- drift instead of SNR;
+- a crossing distance of 2, 5 or 10 km.
+
+None came close to the claimed level.
+
+**Could the test have seen an effect?** Yes. On a practice day, kept out of the results, I injected a fake effect: +1 dB on
+20% of the crossings, far weaker than claimed. It was detected clearly.
+
+## Bottom line
+
+Under the rule fixed in advance, the claim is **not supported**. A 777 crossing a WSPR path leaves no usable trace in the
+reported data. So there is no basis in the data for tracking a plane this way, including the 29.128°S location.
+
+## Limits
+
+- This is 2026 data, not 2014, and the station layout was different then.
+- It tests the published spot data (SNR to 1 dB, one report per 2 minutes), which is all the MH370 analysis had too. It
+  doesn't test raw radio recordings, which WSPR doesn't publish.
+
+Data: WSPR spots from [wspr.live](https://wspr.live) (wsprnet.org database); aircraft positions from
+[adsb.lol](https://adsb.lol), under the Open Database License (ODbL).

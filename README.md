@@ -4,7 +4,7 @@ An independent test of the claim that the WSPR amateur-radio network can detect 
 ("WSPR trip wires"), the method used to propose a crash location for Malaysia Airlines flight MH370 (29.128°S 99.934°E).
 
 **Result (29 November 2026): not supported.** Over 2,062,597 Boeing 777 crossings on 8 pre-drawn days, the AUC is 0.5011
-(95% CI 0.5005–0.5016), against 0.59–0.60 claimed; the +3 h null check gives 0.4997. Full numbers in **[RESULTS.md](RESULTS.md)**.
+(95% CI 0.5005–0.5016), against 0.59–0.60 claimed; the +3 h null check gives 0.4997. Full numbers in **[RESULTS.md](RESULTS.md)**; a plain-language summary in **[EXPLAINER.md](EXPLAINER.md)**.
 
 Published tests of that claim so far chose their windows and thresholds after seeing the data and had no matched controls. This
 test fixes everything in advance:
