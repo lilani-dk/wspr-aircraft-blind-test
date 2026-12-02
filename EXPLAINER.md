@@ -61,9 +61,16 @@ None came close to the claimed level.
 Under the rule fixed in advance, the claim is **not supported**. A 777 crossing a WSPR path leaves no usable trace in the
 reported data. So there is no basis in the data for tracking a plane this way, including the 29.128°S location.
 
+## Follow-up: the 2014 stations
+
+The obvious objection is that 2026 isn't 2014. So I ran a second pre-registered test on four new days, keeping only
+paths between stations that were on the air on the MH370 nights (7–8 March 2014), at the same places: 3,046 crossings.
+Result: **49.15%** (95% range 47.7–50.6%), again chance, and again **not supported**. Details:
+[RESULTS-2014.md](RESULTS-2014.md).
+
 ## Limits
 
-- This is 2026 data, not 2014, and the station layout was different then.
+- This is 2026 data. The follow-up uses the 2014 stations, but 2026 radio conditions and 2026 aircraft.
 - It tests the published spot data (SNR to 1 dB, one report per 2 minutes), which is all the MH370 analysis had too. It
   doesn't test raw radio recordings, which WSPR doesn't publish.
 
