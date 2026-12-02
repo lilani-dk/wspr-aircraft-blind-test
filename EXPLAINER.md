@@ -68,6 +68,26 @@ paths between stations that were on the air on the MH370 nights (7–8 March 201
 Result: **49.15%** (95% range 47.7–50.6%), again chance, and again **not supported**. Details:
 [RESULTS-2014.md](RESULTS-2014.md).
 
+## Follow-up: the flight they published as proof (QTR901)
+
+The authors' best-known single-flight case is Qatar Airways QTR901, Perth to Doha, 1 November 2022 (report of 8 June
+2023, AUC 0.58 claimed). I found that flight's real track in free ADS-B data and tested it, again with the method fixed
+and published before downloading the WSPR data, and this time with **their own** anomaly measure (my values match theirs
+in 146 of 149 rows). I compared the links the plane really crossed with links crossing 351 fake copies of its track,
+moved round the globe, at the same moments.
+
+| | Share of the time |
+|---|---|
+| Pure chance | 50% |
+| Claimed for this flight | 57–58% |
+| **This test** | **49.25%** (95% range 45.8–52.7%) |
+
+Their "detection" rule (two anomalous links within 1 nmi) fired about as often on the fake tracks, where there was no
+plane, as on the real one. And checking their table against where the plane really was: of the 110 links they
+mark as "aircraft present", 104 are in the WSPR database and none of those is a direct crossing away from the stations themselves. 31 pass only on the long path round the world (for example England to
+Germany, "detected" over Perth), 11 end at a station next to the plane, and 62 miss it on both paths. Details:
+[RESULTS-QTR901.md](RESULTS-QTR901.md).
+
 ## Limits
 
 - This is 2026 data. The follow-up uses the 2014 stations, but 2026 radio conditions and 2026 aircraft.

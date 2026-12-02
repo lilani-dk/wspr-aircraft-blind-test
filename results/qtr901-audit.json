@@ -1,0 +1,7614 @@
+{
+ "rows": [
+  {
+   "time": "15:08",
+   "tx": "DL0PBS",
+   "rx": "G4SDL",
+   "marked_present": true,
+   "truth": "dense",
+   "class": "not a crossing",
+   "short_km": 14029.6,
+   "long_km": 300.3,
+   "ends_km": 14025,
+   "bands": [
+    {
+     "band": 10,
+     "snr": -17,
+     "dev": null
+    }
+   ]
+  },
+  {
+   "time": "15:08",
+   "tx": "VK6KOZ",
+   "rx": "AA7NM",
+   "marked_present": true,
+   "truth": "dense",
+   "class": "link ends near the aircraft",
+   "short_km": 0,
+   "long_km": 14.9,
+   "ends_km": 12,
+   "bands": [
+    {
+     "band": 10,
+     "snr": -19,
+     "dev": null
+    }
+   ]
+  },
+  {
+   "time": "15:08",
+   "tx": "VK4CEG",
+   "rx": "VK6WR",
+   "marked_present": true,
+   "truth": "dense",
+   "class": "link ends near the aircraft",
+   "short_km": 0,
+   "long_km": 5.4,
+   "ends_km": 0,
+   "bands": [
+    {
+     "band": 14,
+     "snr": -21,
+     "dev": -0.46
+    }
+   ]
+  },
+  {
+   "time": "15:08",
+   "tx": "VK6KOZ",
+   "rx": "VE6EGN",
+   "marked_present": true,
+   "truth": "dense",
+   "class": "link ends near the aircraft",
+   "short_km": 0,
+   "long_km": 12.5,
+   "ends_km": 12,
+   "bands": [
+    {
+     "band": 10,
+     "snr": -23,
+     "dev": null
+    }
+   ]
+  },
+  {
+   "time": "15:08",
+   "tx": "KC9IQR",
+   "rx": "W4SSC",
+   "marked_present": false,
+   "truth": "dense",
+   "class": "spot not found"
+  },
+  {
+   "time": "15:08",
+   "tx": "N0UDM",
+   "rx": "WD4ELG",
+   "marked_present": false,
+   "truth": "dense",
+   "class": "spot not found"
+  },
+  {
+   "time": "15:08",
+   "tx": "ZL2JE",
+   "rx": "VK6WR",
+   "marked_present": true,
+   "truth": "dense",
+   "class": "link ends near the aircraft",
+   "short_km": 0.5,
+   "long_km": 0,
+   "ends_km": 0,
+   "bands": [
+    {
+     "band": 14,
+     "snr": -28,
+     "dev": null
+    }
+   ]
+  },
+  {
+   "time": "15:08",
+   "tx": "G0VCA",
+   "rx": "DF1DR",
+   "marked_present": true,
+   "truth": "dense",
+   "class": "not a crossing",
+   "short_km": 13967.4,
+   "long_km": 24.7,
+   "ends_km": 13963,
+   "bands": [
+    {
+     "band": 14,
+     "snr": -2,
+     "dev": null
+    }
+   ]
+  },
+  {
+   "time": "15:08",
+   "tx": "KD4EG",
+   "rx": "N6GN/K",
+   "marked_present": true,
+   "truth": "dense",
+   "class": "long path only",
+   "short_km": 16251.3,
+   "long_km": 0,
+   "ends_km": 16249,
+   "bands": [
+    {
+     "band": 18,
+     "snr": -12,
+     "dev": -1.5
+    }
+   ]
+  },
+  {
+   "time": "15:08",
+   "tx": "VK6KOZ",
+   "rx": "VK6RWS",
+   "marked_present": true,
+   "truth": "dense",
+   "class": "link ends near the aircraft",
+   "short_km": 6.9,
+   "long_km": 1,
+   "ends_km": 5,
+   "bands": [
+    {
+     "band": 10,
+     "snr": -6,
+     "dev": null
+    }
+   ]
+  },
+  {
+   "time": "15:08",
+   "tx": "K4COD",
+   "rx": "VK6WR",
+   "marked_present": true,
+   "truth": "dense",
+   "class": "link ends near the aircraft",
+   "short_km": 0.5,
+   "long_km": 0,
+   "ends_km": 0,
+   "bands": [
+    {
+     "band": 14,
+     "snr": -23,
+     "dev": -0.79
+    }
+   ]
+  },
+  {
+   "time": "15:10",
+   "tx": "OE6LHG",
+   "rx": "DJ5MHZ",
+   "marked_present": true,
+   "truth": "dense",
+   "class": "not a crossing",
+   "short_km": 13330.8,
+   "long_km": 932.5,
+   "ends_km": 13322,
+   "bands": [
+    {
+     "band": 7,
+     "snr": -19,
+     "dev": null
+    }
+   ]
+  },
+  {
+   "time": "15:10",
+   "tx": "VK3LU",
+   "rx": "VK6WR",
+   "marked_present": true,
+   "truth": "dense",
+   "class": "link ends near the aircraft",
+   "short_km": 19.3,
+   "long_km": 0,
+   "ends_km": 18,
+   "bands": [
+    {
+     "band": 14,
+     "snr": -22,
+     "dev": null
+    }
+   ]
+  },
+  {
+   "time": "15:10",
+   "tx": "DM1AC",
+   "rx": "G0WZM/A",
+   "marked_present": true,
+   "truth": "dense",
+   "class": "not a crossing",
+   "short_km": 13980.4,
+   "long_km": 14.6,
+   "ends_km": 13988,
+   "bands": [
+    {
+     "band": 10,
+     "snr": -22,
+     "dev": 0.21
+    }
+   ]
+  },
+  {
+   "time": "15:10",
+   "tx": "NJ6E",
+   "rx": "KV0S",
+   "marked_present": true,
+   "truth": "dense",
+   "class": "not a crossing",
+   "short_km": 14724.8,
+   "long_km": 15.4,
+   "ends_km": 14720,
+   "bands": [
+    {
+     "band": 14,
+     "snr": -19,
+     "dev": null
+    }
+   ]
+  },
+  {
+   "time": "15:10",
+   "tx": "KJ7CQC",
+   "rx": "K1RA-PI",
+   "marked_present": false,
+   "truth": "dense",
+   "class": "spot not found"
+  },
+  {
+   "time": "15:10",
+   "tx": "KJ7CQC",
+   "rx": "K1RA-4",
+   "marked_present": false,
+   "truth": "dense",
+   "class": "spot not found"
+  },
+  {
+   "time": "15:10",
+   "tx": "W2SW",
+   "rx": "W1BW-1",
+   "marked_present": false,
+   "truth": "dense",
+   "class": "spot not found"
+  },
+  {
+   "time": "15:10",
+   "tx": "KE8OLL",
+   "rx": "KJ6EI/VE7",
+   "marked_present": false,
+   "truth": "dense",
+   "class": "spot not found"
+  },
+  {
+   "time": "15:10",
+   "tx": "W4HY",
+   "rx": "EA8BFC",
+   "marked_present": true,
+   "truth": "dense",
+   "class": "spot not found"
+  },
+  {
+   "time": "15:10",
+   "tx": "3D2UR",
+   "rx": "VK6WR",
+   "marked_present": true,
+   "truth": "dense",
+   "class": "link ends near the aircraft",
+   "short_km": 8.7,
+   "long_km": 1.2,
+   "ends_km": 18,
+   "bands": [
+    {
+     "band": 14,
+     "snr": -23,
+     "dev": -1.11
+    }
+   ]
+  },
+  {
+   "time": "15:10",
+   "tx": "ON7KB",
+   "rx": "DE1LON",
+   "marked_present": true,
+   "truth": "dense",
+   "class": "not a crossing",
+   "short_km": 13984.5,
+   "long_km": 61.8,
+   "ends_km": 13992,
+   "bands": [
+    {
+     "band": 10,
+     "snr": 1,
+     "dev": 0.77
+    }
+   ]
+  },
+  {
+   "time": "15:10",
+   "tx": "S77HQ",
+   "rx": "VK6WR",
+   "marked_present": true,
+   "truth": "dense",
+   "class": "link ends near the aircraft",
+   "short_km": 0,
+   "long_km": 10.1,
+   "ends_km": 18,
+   "bands": [
+    {
+     "band": 14,
+     "snr": -27,
+     "dev": null
+    }
+   ]
+  },
+  {
+   "time": "15:10",
+   "tx": "S77HQ",
+   "rx": "VK6WR",
+   "marked_present": true,
+   "truth": "dense",
+   "class": "link ends near the aircraft",
+   "short_km": 0,
+   "long_km": 10.1,
+   "ends_km": 18,
+   "bands": [
+    {
+     "band": 14,
+     "snr": -27,
+     "dev": null
+    }
+   ]
+  },
+  {
+   "time": "15:12",
+   "tx": "AC0G",
+   "rx": "KP4MD",
+   "marked_present": true,
+   "truth": "dense",
+   "class": "spot not found"
+  },
+  {
+   "time": "15:12",
+   "tx": "N9HZX",
+   "rx": "KA7OEI-1",
+   "marked_present": true,
+   "truth": "dense",
+   "class": "not a crossing",
+   "short_km": 15672.9,
+   "long_km": 49.8,
+   "ends_km": 15679,
+   "bands": [
+    {
+     "band": 18,
+     "snr": 13,
+     "dev": 1.2
+    }
+   ]
+  },
+  {
+   "time": "15:12",
+   "tx": "K7CMI",
+   "rx": "K9DZT",
+   "marked_present": true,
+   "truth": "dense",
+   "class": "not a crossing",
+   "short_km": 15900.1,
+   "long_km": 46.3,
+   "ends_km": 15896,
+   "bands": [
+    {
+     "band": 14,
+     "snr": -19,
+     "dev": -1.16
+    }
+   ]
+  },
+  {
+   "time": "15:12",
+   "tx": "G8LDJ",
+   "rx": "OK1HRA",
+   "marked_present": true,
+   "truth": "dense",
+   "class": "not a crossing",
+   "short_km": 13442.6,
+   "long_km": 96.8,
+   "ends_km": 13452,
+   "bands": [
+    {
+     "band": 10,
+     "snr": 2,
+     "dev": -0.82
+    }
+   ]
+  },
+  {
+   "time": "15:14",
+   "tx": "KB3LC",
+   "rx": "W3ENR",
+   "marked_present": true,
+   "truth": "dense",
+   "class": "not a crossing",
+   "short_km": 18614.6,
+   "long_km": 107.5,
+   "ends_km": 18611,
+   "bands": [
+    {
+     "band": 10,
+     "snr": -8,
+     "dev": -0.18
+    }
+   ]
+  },
+  {
+   "time": "15:14",
+   "tx": "EI7II",
+   "rx": "DC5AL-R",
+   "marked_present": false,
+   "truth": "dense",
+   "class": "spot not found"
+  },
+  {
+   "time": "15:14",
+   "tx": "KD9TVU",
+   "rx": "WD4IMI",
+   "marked_present": false,
+   "truth": "dense",
+   "class": "spot not found"
+  },
+  {
+   "time": "15:14",
+   "tx": "ZL1ZLD",
+   "rx": "VK6WR",
+   "marked_present": true,
+   "truth": "dense",
+   "class": "link ends near the aircraft",
+   "short_km": 49.6,
+   "long_km": 3,
+   "ends_km": 62,
+   "bands": [
+    {
+     "band": 14,
+     "snr": -27,
+     "dev": -1.85
+    }
+   ]
+  },
+  {
+   "time": "15:14",
+   "tx": "SO7NA",
+   "rx": "G4SDL",
+   "marked_present": true,
+   "truth": "dense",
+   "class": "long path only",
+   "short_km": 13078.8,
+   "long_km": 0,
+   "ends_km": 13075,
+   "bands": [
+    {
+     "band": 21,
+     "snr": -19,
+     "dev": null
+    }
+   ]
+  },
+  {
+   "time": "15:14",
+   "tx": "KI4NGA",
+   "rx": "HERMES-LITE",
+   "marked_present": true,
+   "truth": "dense",
+   "class": "not a crossing",
+   "short_km": 14900.9,
+   "long_km": 42.7,
+   "ends_km": 14896,
+   "bands": [
+    {
+     "band": 18,
+     "snr": -26,
+     "dev": null
+    }
+   ]
+  },
+  {
+   "time": "15:16",
+   "tx": "NJ6E",
+   "rx": "AD0MO",
+   "marked_present": true,
+   "truth": "dense",
+   "class": "not a crossing",
+   "short_km": 14766.2,
+   "long_km": 8.5,
+   "ends_km": 14760,
+   "bands": [
+    {
+     "band": 24,
+     "snr": -27,
+     "dev": null
+    }
+   ]
+  },
+  {
+   "time": "15:16",
+   "tx": "N7LUF",
+   "rx": "K9DZT",
+   "marked_present": true,
+   "truth": "dense",
+   "class": "not a crossing",
+   "short_km": 14861.2,
+   "long_km": 44.9,
+   "ends_km": 14866,
+   "bands": [
+    {
+     "band": 21,
+     "snr": -10,
+     "dev": 0.11
+    }
+   ]
+  },
+  {
+   "time": "15:16",
+   "tx": "KA3DHV",
+   "rx": "EA8/DF4UE",
+   "marked_present": true,
+   "truth": "dense",
+   "class": "not a crossing",
+   "short_km": 15150.3,
+   "long_km": 6,
+   "ends_km": 15138,
+   "bands": [
+    {
+     "band": 21,
+     "snr": -23,
+     "dev": 0
+    }
+   ]
+  },
+  {
+   "time": "15:16",
+   "tx": "K4EH",
+   "rx": "KG5ZDA",
+   "marked_present": false,
+   "truth": "dense",
+   "class": "long path only",
+   "short_km": 17035.1,
+   "long_km": 0.5,
+   "ends_km": 17045,
+   "bands": [
+    {
+     "band": 10,
+     "snr": -25,
+     "dev": -0.91
+    }
+   ]
+  },
+  {
+   "time": "15:16",
+   "tx": "PS8RF",
+   "rx": "WA2TP",
+   "marked_present": false,
+   "truth": "dense",
+   "class": "spot not found"
+  },
+  {
+   "time": "15:16",
+   "tx": "K4EH",
+   "rx": "KG5ZDA",
+   "marked_present": true,
+   "truth": "dense",
+   "class": "long path only",
+   "short_km": 17035.1,
+   "long_km": 0.5,
+   "ends_km": 17045,
+   "bands": [
+    {
+     "band": 10,
+     "snr": -25,
+     "dev": -0.91
+    }
+   ]
+  },
+  {
+   "time": "15:16",
+   "tx": "G7GYP",
+   "rx": "DF1DR",
+   "marked_present": true,
+   "truth": "dense",
+   "class": "not a crossing",
+   "short_km": 13892,
+   "long_km": 13.1,
+   "ends_km": 13880,
+   "bands": [
+    {
+     "band": 14,
+     "snr": 1,
+     "dev": 0.8
+    }
+   ]
+  },
+  {
+   "time": "15:16",
+   "tx": "WF1L",
+   "rx": "KX4AZ/T1",
+   "marked_present": true,
+   "truth": "dense",
+   "class": "not a crossing",
+   "short_km": 17751.1,
+   "long_km": 126.7,
+   "ends_km": 17755,
+   "bands": [
+    {
+     "band": 14,
+     "snr": -20,
+     "dev": null
+    }
+   ]
+  },
+  {
+   "time": "15:16",
+   "tx": "WF1L",
+   "rx": "KX4AZ/T1",
+   "marked_present": true,
+   "truth": "dense",
+   "class": "not a crossing",
+   "short_km": 17751.1,
+   "long_km": 126.7,
+   "ends_km": 17755,
+   "bands": [
+    {
+     "band": 14,
+     "snr": -20,
+     "dev": null
+    }
+   ]
+  },
+  {
+   "time": "15:18",
+   "tx": "W4SSC",
+   "rx": "N0NAS",
+   "marked_present": false,
+   "truth": "dense",
+   "class": "spot not found"
+  },
+  {
+   "time": "15:18",
+   "tx": "G4LCM",
+   "rx": "DK8JP",
+   "marked_present": false,
+   "truth": "dense",
+   "class": "spot not found"
+  },
+  {
+   "time": "15:20",
+   "tx": "KO4GBW",
+   "rx": "KPH",
+   "marked_present": true,
+   "truth": "dense",
+   "class": "not a crossing",
+   "short_km": 14796.5,
+   "long_km": 26.9,
+   "ends_km": 14790,
+   "bands": [
+    {
+     "band": 14,
+     "snr": -18,
+     "dev": 0.74
+    }
+   ]
+  },
+  {
+   "time": "15:20",
+   "tx": "KC9IQR",
+   "rx": "KX40",
+   "marked_present": true,
+   "truth": "dense",
+   "class": "spot not found"
+  },
+  {
+   "time": "15:20",
+   "tx": "WA0LEK",
+   "rx": "AC0G",
+   "marked_present": true,
+   "truth": "dense",
+   "class": "not a crossing",
+   "short_km": 16348.7,
+   "long_km": 79.1,
+   "ends_km": 16343,
+   "bands": [
+    {
+     "band": 10,
+     "snr": -24,
+     "dev": null
+    }
+   ]
+  },
+  {
+   "time": "15:20",
+   "tx": "WA5CB",
+   "rx": "N2TAO",
+   "marked_present": false,
+   "truth": "dense",
+   "class": "spot not found"
+  },
+  {
+   "time": "15:20",
+   "tx": "WA8RC",
+   "rx": "N4TVC",
+   "marked_present": false,
+   "truth": "dense",
+   "class": "spot not found"
+  },
+  {
+   "time": "15:22",
+   "tx": "G4ZFQ",
+   "rx": "DJ9PC",
+   "marked_present": true,
+   "truth": "dense",
+   "class": "not a crossing",
+   "short_km": 13509.2,
+   "long_km": 5.8,
+   "ends_km": 13496,
+   "bands": [
+    {
+     "band": 5,
+     "snr": -5,
+     "dev": -0.43
+    }
+   ]
+  },
+  {
+   "time": "15:22",
+   "tx": "DL6NL",
+   "rx": "ON5KQ",
+   "marked_present": false,
+   "truth": "dense",
+   "class": "spot not found"
+  },
+  {
+   "time": "15:22",
+   "tx": "DL6NL",
+   "rx": "ON5KQ",
+   "marked_present": false,
+   "truth": "dense",
+   "class": "spot not found"
+  },
+  {
+   "time": "15:22",
+   "tx": "KO4GBW",
+   "rx": "WB7ABP/K",
+   "marked_present": true,
+   "truth": "dense",
+   "class": "not a crossing",
+   "short_km": 14832.4,
+   "long_km": 21.8,
+   "ends_km": 14826,
+   "bands": [
+    {
+     "band": 18,
+     "snr": -28,
+     "dev": -1.96
+    }
+   ]
+  },
+  {
+   "time": "15:22",
+   "tx": "ZL2MWS",
+   "rx": "VK6WR",
+   "marked_present": true,
+   "truth": "dense",
+   "class": "long path only",
+   "short_km": 178.2,
+   "long_km": 0,
+   "ends_km": 167,
+   "bands": [
+    {
+     "band": 14,
+     "snr": -26,
+     "dev": -1.71
+    }
+   ]
+  },
+  {
+   "time": "15:22",
+   "tx": "KO4GBW",
+   "rx": "KP4MD",
+   "marked_present": true,
+   "truth": "dense",
+   "class": "not a crossing",
+   "short_km": 14965.6,
+   "long_km": 26.1,
+   "ends_km": 14959,
+   "bands": [
+    {
+     "band": 18,
+     "snr": -25,
+     "dev": -0.93
+    }
+   ]
+  },
+  {
+   "time": "15:24",
+   "tx": "K7CMI",
+   "rx": "K9IMM",
+   "marked_present": true,
+   "truth": "dense",
+   "class": "not a crossing",
+   "short_km": 15957.1,
+   "long_km": 51.2,
+   "ends_km": 15953,
+   "bands": [
+    {
+     "band": 7,
+     "snr": -25,
+     "dev": -0.69
+    }
+   ]
+  },
+  {
+   "time": "15:24",
+   "tx": "K0CFW",
+   "rx": "KX40",
+   "marked_present": true,
+   "truth": "dense",
+   "class": "spot not found"
+  },
+  {
+   "time": "15:24",
+   "tx": "N8MH",
+   "rx": "KPH",
+   "marked_present": true,
+   "truth": "dense",
+   "class": "long path only",
+   "short_km": 14815.9,
+   "long_km": 0,
+   "ends_km": 14821,
+   "bands": [
+    {
+     "band": 14,
+     "snr": -23,
+     "dev": null
+    }
+   ]
+  },
+  {
+   "time": "15:24",
+   "tx": "W9VW",
+   "rx": "KK6PR",
+   "marked_present": false,
+   "truth": "dense",
+   "class": "spot not found"
+  },
+  {
+   "time": "15:24",
+   "tx": "M0DMC",
+   "rx": "PA1JMS",
+   "marked_present": false,
+   "truth": "dense",
+   "class": "spot not found"
+  },
+  {
+   "time": "15:24",
+   "tx": "N8VZ",
+   "rx": "KL7NA",
+   "marked_present": false,
+   "truth": "dense",
+   "class": "spot not found"
+  },
+  {
+   "time": "15:24",
+   "tx": "G4USI/W",
+   "rx": "DL4RU",
+   "marked_present": false,
+   "truth": "dense",
+   "class": "long path only",
+   "short_km": 13421.5,
+   "long_km": 3.1,
+   "ends_km": 13408,
+   "bands": [
+    {
+     "band": 10,
+     "snr": -7,
+     "dev": 1.17
+    }
+   ]
+  },
+  {
+   "time": "15:24",
+   "tx": "G4USI/W",
+   "rx": "DL4RU",
+   "marked_present": true,
+   "truth": "dense",
+   "class": "long path only",
+   "short_km": 13421.5,
+   "long_km": 3.1,
+   "ends_km": 13408,
+   "bands": [
+    {
+     "band": 10,
+     "snr": -7,
+     "dev": 1.17
+    }
+   ]
+  },
+  {
+   "time": "15:26",
+   "tx": "N8VZ",
+   "rx": "KE0YBL",
+   "marked_present": true,
+   "truth": "dense",
+   "class": "not a crossing",
+   "short_km": 17052.7,
+   "long_km": 22.3,
+   "ends_km": 17048,
+   "bands": [
+    {
+     "band": 14,
+     "snr": -22,
+     "dev": -0.74
+    }
+   ]
+  },
+  {
+   "time": "15:26",
+   "tx": "K9DZT",
+   "rx": "VA7SL",
+   "marked_present": true,
+   "truth": "dense",
+   "class": "not a crossing",
+   "short_km": 14946.5,
+   "long_km": 3.8,
+   "ends_km": 14951,
+   "bands": [
+    {
+     "band": 14,
+     "snr": -19,
+     "dev": null
+    }
+   ]
+  },
+  {
+   "time": "15:26",
+   "tx": "N0UDM",
+   "rx": "WA2N",
+   "marked_present": false,
+   "truth": "dense",
+   "class": "spot not found"
+  },
+  {
+   "time": "15:26",
+   "tx": "K4COD",
+   "rx": "KF5QDQ",
+   "marked_present": false,
+   "truth": "dense",
+   "class": "spot not found"
+  },
+  {
+   "time": "15:26",
+   "tx": "NI0L",
+   "rx": "N4TTN",
+   "marked_present": true,
+   "truth": "dense",
+   "class": "long path only",
+   "short_km": 16392,
+   "long_km": 1,
+   "ends_km": 16400,
+   "bands": [
+    {
+     "band": 14,
+     "snr": -15,
+     "dev": null
+    }
+   ]
+  },
+  {
+   "time": "15:26",
+   "tx": "WA1RAJ",
+   "rx": "WA9WTK",
+   "marked_present": true,
+   "truth": "dense",
+   "class": "not a crossing",
+   "short_km": 18615.3,
+   "long_km": 91.7,
+   "ends_km": 18618,
+   "bands": [
+    {
+     "band": 7,
+     "snr": 6,
+     "dev": null
+    }
+   ]
+  },
+  {
+   "time": "15:26",
+   "tx": "VK6XT",
+   "rx": "VK2ATZ",
+   "marked_present": true,
+   "truth": "dense",
+   "class": "long path only",
+   "short_km": 279.9,
+   "long_km": 0,
+   "ends_km": 289,
+   "bands": [
+    {
+     "band": 7,
+     "snr": -19,
+     "dev": -1.02
+    }
+   ]
+  },
+  {
+   "time": "15:28",
+   "tx": "AE9J",
+   "rx": "KK6PR",
+   "marked_present": true,
+   "truth": "dense",
+   "class": "not a crossing",
+   "short_km": 15061.9,
+   "long_km": 50.3,
+   "ends_km": 15057,
+   "bands": [
+    {
+     "band": 10,
+     "snr": -25,
+     "dev": null
+    }
+   ]
+  },
+  {
+   "time": "15:28",
+   "tx": "DL3EL",
+   "rx": "G3ZIL",
+   "marked_present": true,
+   "truth": "dense",
+   "class": "not a crossing",
+   "short_km": 13603,
+   "long_km": 4.6,
+   "ends_km": 13614,
+   "bands": [
+    {
+     "band": 14,
+     "snr": 4,
+     "dev": null
+    }
+   ]
+  },
+  {
+   "time": "15:28",
+   "tx": "KE8OLL",
+   "rx": "N4TVC",
+   "marked_present": false,
+   "truth": "dense",
+   "class": "spot not found"
+  },
+  {
+   "time": "15:28",
+   "tx": "PA7D",
+   "rx": "DC7TO",
+   "marked_present": true,
+   "truth": "dense",
+   "class": "long path only",
+   "short_km": 13356.8,
+   "long_km": 1.1,
+   "ends_km": 13343,
+   "bands": [
+    {
+     "band": 10,
+     "snr": -23,
+     "dev": null
+    }
+   ]
+  },
+  {
+   "time": "15:30",
+   "tx": "KC2TER",
+   "rx": "VE3GEN",
+   "marked_present": true,
+   "truth": "dense",
+   "class": "not a crossing",
+   "short_km": 17889.3,
+   "long_km": 97,
+   "ends_km": 17889,
+   "bands": [
+    {
+     "band": 14,
+     "snr": -8,
+     "dev": 0.74
+    }
+   ]
+  },
+  {
+   "time": "15:30",
+   "tx": "K7CMI",
+   "rx": "N4MXZ",
+   "marked_present": true,
+   "truth": "dense",
+   "class": "long path only",
+   "short_km": 15984.4,
+   "long_km": 0,
+   "ends_km": 15981,
+   "bands": [
+    {
+     "band": 18,
+     "snr": -23,
+     "dev": null
+    }
+   ]
+  },
+  {
+   "time": "15:30",
+   "tx": "KB3LC",
+   "rx": "VE6EGN",
+   "marked_present": true,
+   "truth": "dense",
+   "class": "not a crossing",
+   "short_km": 15451.3,
+   "long_km": 26.4,
+   "ends_km": 15454,
+   "bands": [
+    {
+     "band": 10,
+     "snr": -14,
+     "dev": 0.1
+    }
+   ]
+  },
+  {
+   "time": "15:30",
+   "tx": "AE9J",
+   "rx": "W7PUA",
+   "marked_present": false,
+   "truth": "dense",
+   "class": "spot not found"
+  },
+  {
+   "time": "15:30",
+   "tx": "N4JJS",
+   "rx": "N6GN/K",
+   "marked_present": false,
+   "truth": "dense",
+   "class": "spot not found"
+  },
+  {
+   "time": "15:30",
+   "tx": "KO4GBW",
+   "rx": "N6GN/K",
+   "marked_present": false,
+   "truth": "dense",
+   "class": "spot not found"
+  },
+  {
+   "time": "15:32",
+   "tx": "KB0TNG",
+   "rx": "K9DZT",
+   "marked_present": true,
+   "truth": "dense",
+   "class": "not a crossing",
+   "short_km": 17226.1,
+   "long_km": 11.8,
+   "ends_km": 17230,
+   "bands": [
+    {
+     "band": 10,
+     "snr": 6,
+     "dev": 0.61
+    }
+   ]
+  },
+  {
+   "time": "15:32",
+   "tx": "KV4XY",
+   "rx": "KFS",
+   "marked_present": true,
+   "truth": "dense",
+   "class": "long path only",
+   "short_km": 14914.2,
+   "long_km": 0.1,
+   "ends_km": 14922,
+   "bands": [
+    {
+     "band": 28,
+     "snr": -10,
+     "dev": null
+    }
+   ]
+  },
+  {
+   "time": "15:32",
+   "tx": "N9NIC",
+   "rx": "HERMES-LITE",
+   "marked_present": true,
+   "truth": "dense",
+   "class": "not a crossing",
+   "short_km": 14991.7,
+   "long_km": 956,
+   "ends_km": 14997,
+   "bands": [
+    {
+     "band": 18,
+     "snr": -21,
+     "dev": null
+    }
+   ]
+  },
+  {
+   "time": "15:32",
+   "tx": "AJ4FW",
+   "rx": "KK6PR",
+   "marked_present": true,
+   "truth": "dense",
+   "class": "long path only",
+   "short_km": 15074.7,
+   "long_km": 3.4,
+   "ends_km": 15081,
+   "bands": [
+    {
+     "band": 18,
+     "snr": -12,
+     "dev": -0.09
+    }
+   ]
+  },
+  {
+   "time": "15:32",
+   "tx": "KI4NGA",
+   "rx": "K1HTV-4",
+   "marked_present": true,
+   "truth": "dense",
+   "class": "not a crossing",
+   "short_km": 18674.9,
+   "long_km": 444.1,
+   "ends_km": 18672,
+   "bands": [
+    {
+     "band": 7,
+     "snr": -20,
+     "dev": 0.05
+    }
+   ]
+  },
+  {
+   "time": "15:32",
+   "tx": "G0MBA",
+   "rx": "SWL1/JO21",
+   "marked_present": false,
+   "truth": "dense",
+   "class": "spot not found"
+  },
+  {
+   "time": "15:32",
+   "tx": "EI7II",
+   "rx": "2E0PYB",
+   "marked_present": false,
+   "truth": "dense",
+   "class": "spot not found"
+  },
+  {
+   "time": "15:32",
+   "tx": "KA8JMW",
+   "rx": "KF5GCF",
+   "marked_present": false,
+   "truth": "dense",
+   "class": "spot not found"
+  },
+  {
+   "time": "15:32",
+   "tx": "NJ6E",
+   "rx": "WA2N",
+   "marked_present": false,
+   "truth": "dense",
+   "class": "long path only",
+   "short_km": 14881.9,
+   "long_km": 0,
+   "ends_km": 14882,
+   "bands": [
+    {
+     "band": 18,
+     "snr": -18,
+     "dev": -0.99
+    }
+   ]
+  },
+  {
+   "time": "15:32",
+   "tx": "NJ6E",
+   "rx": "WA2N",
+   "marked_present": true,
+   "truth": "dense",
+   "class": "long path only",
+   "short_km": 14881.9,
+   "long_km": 0,
+   "ends_km": 14882,
+   "bands": [
+    {
+     "band": 18,
+     "snr": -18,
+     "dev": -0.99
+    }
+   ]
+  },
+  {
+   "time": "15:34",
+   "tx": "DF7PE",
+   "rx": "F4VTQ",
+   "marked_present": true,
+   "truth": "dense",
+   "class": "not a crossing",
+   "short_km": 13460.3,
+   "long_km": 194.6,
+   "ends_km": 13472,
+   "bands": [
+    {
+     "band": 7,
+     "snr": -16,
+     "dev": 0.4
+    }
+   ]
+  },
+  {
+   "time": "15:34",
+   "tx": "KC5CQW",
+   "rx": "AI6VN/KH6",
+   "marked_present": true,
+   "truth": "dense",
+   "class": "long path only",
+   "short_km": 11220,
+   "long_km": 0.1,
+   "ends_km": 11229,
+   "bands": [
+    {
+     "band": 10,
+     "snr": -18,
+     "dev": -0.36
+    }
+   ]
+  },
+  {
+   "time": "15:34",
+   "tx": "DL0PBS",
+   "rx": "DL0073SWL",
+   "marked_present": false,
+   "truth": "dense",
+   "class": "spot not found"
+  },
+  {
+   "time": "15:34",
+   "tx": "KV4PD",
+   "rx": "KFS",
+   "marked_present": false,
+   "truth": "dense",
+   "class": "spot not found"
+  },
+  {
+   "time": "15:34",
+   "tx": "OK2SAM",
+   "rx": "DF1DR",
+   "marked_present": true,
+   "truth": "dense",
+   "class": "long path only",
+   "short_km": 12844.8,
+   "long_km": 0.1,
+   "ends_km": 12856,
+   "bands": [
+    {
+     "band": 10,
+     "snr": -33,
+     "dev": -3.37
+    }
+   ]
+  },
+  {
+   "time": "15:36",
+   "tx": "KD5BLK",
+   "rx": "WA5DJJ",
+   "marked_present": true,
+   "truth": "dense",
+   "class": "spot not found"
+  },
+  {
+   "time": "15:38",
+   "tx": "EI7II",
+   "rx": "DK1BL/2",
+   "marked_present": true,
+   "truth": "dense",
+   "class": "not a crossing",
+   "short_km": 13639.2,
+   "long_km": 6.8,
+   "ends_km": 13651,
+   "bands": [
+    {
+     "band": 14,
+     "snr": -11,
+     "dev": null
+    }
+   ]
+  },
+  {
+   "time": "15:38",
+   "tx": "EI7II",
+   "rx": "PH4RTM",
+   "marked_present": true,
+   "truth": "dense",
+   "class": "not a crossing",
+   "short_km": 13668.5,
+   "long_km": 6.6,
+   "ends_km": 13680,
+   "bands": [
+    {
+     "band": 14,
+     "snr": -1,
+     "dev": 0.03
+    }
+   ]
+  },
+  {
+   "time": "15:38",
+   "tx": "WU4R",
+   "rx": "KP4MB",
+   "marked_present": false,
+   "truth": "dense",
+   "class": "spot not found"
+  },
+  {
+   "time": "15:38",
+   "tx": "KB4ZVM",
+   "rx": "KFS",
+   "marked_present": false,
+   "truth": "dense",
+   "class": "spot not found"
+  },
+  {
+   "time": "17:22",
+   "tx": "K0CFW",
+   "rx": "KN4TGQ",
+   "marked_present": false,
+   "truth": "route",
+   "class": "long path only",
+   "short_km": 16995.1,
+   "long_km": 3.5,
+   "ends_km": 16988,
+   "bands": [
+    {
+     "band": 14,
+     "snr": -26,
+     "dev": -0.23
+    }
+   ]
+  },
+  {
+   "time": "17:22",
+   "tx": "WX9Z",
+   "rx": "KN4TGQ",
+   "marked_present": false,
+   "truth": "route",
+   "class": "long path only",
+   "short_km": 17817.1,
+   "long_km": 0.5,
+   "ends_km": 17824,
+   "bands": [
+    {
+     "band": 14,
+     "snr": -25,
+     "dev": 0.65
+    }
+   ]
+  },
+  {
+   "time": "17:22",
+   "tx": "PA3CQE",
+   "rx": "YO8STB",
+   "marked_present": false,
+   "truth": "route",
+   "class": "not a crossing",
+   "short_km": 10577.2,
+   "long_km": 29.4,
+   "ends_km": 10589,
+   "bands": [
+    {
+     "band": 14,
+     "snr": -16,
+     "dev": 0.54
+    }
+   ]
+  },
+  {
+   "time": "17:22",
+   "tx": "OK2SAM",
+   "rx": "DF1DR",
+   "marked_present": false,
+   "truth": "route",
+   "class": "long path only",
+   "short_km": 11317.1,
+   "long_km": 2,
+   "ends_km": 11329,
+   "bands": [
+    {
+     "band": 7,
+     "snr": -18,
+     "dev": 0.52
+    }
+   ]
+  },
+  {
+   "time": "17:22",
+   "tx": "AC9YY",
+   "rx": "KC4GO",
+   "marked_present": false,
+   "truth": "route",
+   "class": "not a crossing",
+   "short_km": 17446.8,
+   "long_km": 30.2,
+   "ends_km": 17454,
+   "bands": [
+    {
+     "band": 14,
+     "snr": -26,
+     "dev": -0.44
+    }
+   ]
+  },
+  {
+   "time": "17:22",
+   "tx": "OK2SAM",
+   "rx": "PA3ABK",
+   "marked_present": false,
+   "truth": "route",
+   "class": "not a crossing",
+   "short_km": 11343.4,
+   "long_km": 24.6,
+   "ends_km": 11329,
+   "bands": [
+    {
+     "band": 7,
+     "snr": -16,
+     "dev": 0.42
+    }
+   ]
+  },
+  {
+   "time": "17:22",
+   "tx": "N2TAO",
+   "rx": "N9AWU",
+   "marked_present": false,
+   "truth": "route",
+   "class": "long path only",
+   "short_km": 17741.2,
+   "long_km": 0,
+   "ends_km": 17741,
+   "bands": [
+    {
+     "band": 14,
+     "snr": -8,
+     "dev": 0.32
+    }
+   ]
+  },
+  {
+   "time": "17:22",
+   "tx": "W4SWQ",
+   "rx": "VE3GEN",
+   "marked_present": false,
+   "truth": "route",
+   "class": "not a crossing",
+   "short_km": 17105.9,
+   "long_km": 28.2,
+   "ends_km": 17115,
+   "bands": [
+    {
+     "band": 14,
+     "snr": -16,
+     "dev": 0.3
+    }
+   ]
+  },
+  {
+   "time": "17:22",
+   "tx": "N4ZAX",
+   "rx": "K9DZT",
+   "marked_present": false,
+   "truth": "route",
+   "class": "not a crossing",
+   "short_km": 17342.1,
+   "long_km": 197.8,
+   "ends_km": 17334,
+   "bands": [
+    {
+     "band": 14,
+     "snr": -16,
+     "dev": -0.27
+    }
+   ]
+  },
+  {
+   "time": "17:22",
+   "tx": "ON4IV",
+   "rx": "ON5KQ",
+   "marked_present": true,
+   "truth": "route",
+   "class": "not a crossing",
+   "short_km": 12283.5,
+   "long_km": 185.6,
+   "ends_km": 12295,
+   "bands": [
+    {
+     "band": 7,
+     "snr": -4,
+     "dev": 0.27
+    }
+   ]
+  },
+  {
+   "time": "17:22",
+   "tx": "WM4B",
+   "rx": "W1CLM",
+   "marked_present": true,
+   "truth": "route",
+   "class": "not a crossing",
+   "short_km": 17621.6,
+   "long_km": 89.6,
+   "ends_km": 17614,
+   "bands": [
+    {
+     "band": 7,
+     "snr": -23,
+     "dev": -0.26
+    }
+   ]
+  },
+  {
+   "time": "17:22",
+   "tx": "N1XRR",
+   "rx": "KB8VUC",
+   "marked_present": false,
+   "truth": "route",
+   "class": "not a crossing",
+   "short_km": 17428,
+   "long_km": 24.5,
+   "ends_km": 17436,
+   "bands": [
+    {
+     "band": 14,
+     "snr": -12,
+     "dev": 0.24
+    }
+   ]
+  },
+  {
+   "time": "17:22",
+   "tx": "G4ZFQ",
+   "rx": "DJ9PC",
+   "marked_present": true,
+   "truth": "route",
+   "class": "not a crossing",
+   "short_km": 11794.8,
+   "long_km": 9.1,
+   "ends_km": 11807,
+   "bands": [
+    {
+     "band": 5,
+     "snr": -2,
+     "dev": -0.17
+    }
+   ]
+  },
+  {
+   "time": "17:22",
+   "tx": "WB2TNC",
+   "rx": "WS3W",
+   "marked_present": true,
+   "truth": "route",
+   "class": "not a crossing",
+   "short_km": 17942.1,
+   "long_km": 68.8,
+   "ends_km": 17930,
+   "bands": [
+    {
+     "band": 10,
+     "snr": -3,
+     "dev": -0.03
+    }
+   ]
+  },
+  {
+   "time": "17:22",
+   "tx": "W2RCL",
+   "rx": "N2HQI",
+   "marked_present": false,
+   "truth": "route",
+   "class": "not a crossing",
+   "short_km": 17501.6,
+   "long_km": 182.8,
+   "ends_km": 17512,
+   "bands": [
+    {
+     "band": 7,
+     "snr": 8,
+     "dev": 0.02
+    }
+   ]
+  },
+  {
+   "time": "17:22",
+   "tx": "G4USI/W",
+   "rx": "DL4RU",
+   "marked_present": true,
+   "truth": "route",
+   "class": "not a crossing",
+   "short_km": 11733.8,
+   "long_km": 8.4,
+   "ends_km": 11746,
+   "bands": [
+    {
+     "band": 10,
+     "snr": -14,
+     "dev": -1.31
+    }
+   ]
+  },
+  {
+   "time": "17:22",
+   "tx": "AC3SS",
+   "rx": "N2HQI",
+   "marked_present": false,
+   "truth": "route",
+   "class": "long path only",
+   "short_km": 17515.9,
+   "long_km": 0,
+   "ends_km": 17512,
+   "bands": [
+    {
+     "band": 7,
+     "snr": 11,
+     "dev": 0.82
+    }
+   ]
+  },
+  {
+   "time": "17:22",
+   "tx": "KN6GHI",
+   "rx": "ND7M",
+   "marked_present": true,
+   "truth": "route",
+   "class": "not a crossing",
+   "short_km": 15357,
+   "long_km": 17.9,
+   "ends_km": 15357,
+   "bands": [
+    {
+     "band": 7,
+     "snr": -23,
+     "dev": -0.8
+    }
+   ]
+  },
+  {
+   "time": "17:22",
+   "tx": "KI4NGA",
+   "rx": "VE3OSQ",
+   "marked_present": false,
+   "truth": "route",
+   "class": "not a crossing",
+   "short_km": 17234.3,
+   "long_km": 153.8,
+   "ends_km": 17245,
+   "bands": [
+    {
+     "band": 10,
+     "snr": -11,
+     "dev": 0.79
+    }
+   ]
+  },
+  {
+   "time": "17:22",
+   "tx": "G8ORM",
+   "rx": "DL7VDX",
+   "marked_present": false,
+   "truth": "route",
+   "class": "not a crossing",
+   "short_km": 11721.8,
+   "long_km": 12.3,
+   "ends_km": 11707,
+   "bands": [
+    {
+     "band": 3,
+     "snr": -21,
+     "dev": null
+    }
+   ]
+  },
+  {
+   "time": "17:22",
+   "tx": "OK2SAM",
+   "rx": "M7DOY",
+   "marked_present": false,
+   "truth": "route",
+   "class": "not a crossing",
+   "short_km": 11317.1,
+   "long_km": 4.7,
+   "ends_km": 11329,
+   "bands": [
+    {
+     "band": 14,
+     "snr": -22,
+     "dev": 0.77
+    }
+   ]
+  },
+  {
+   "time": "17:22",
+   "tx": "PA2PGU",
+   "rx": "EI8KG",
+   "marked_present": true,
+   "truth": "route",
+   "class": "not a crossing",
+   "short_km": 12178.7,
+   "long_km": 164.6,
+   "ends_km": 12164,
+   "bands": [
+    {
+     "band": 7,
+     "snr": -19,
+     "dev": 0.7
+    }
+   ]
+  },
+  {
+   "time": "17:24",
+   "tx": "ON7KB",
+   "rx": "G3VIW",
+   "marked_present": false,
+   "truth": "route",
+   "class": "spot not found"
+  },
+  {
+   "time": "17:24",
+   "tx": "W5NR",
+   "rx": "KFS",
+   "marked_present": false,
+   "truth": "route",
+   "class": "long path only",
+   "short_km": 15327.3,
+   "long_km": 0,
+   "ends_km": 15327,
+   "bands": [
+    {
+     "band": 24,
+     "snr": -7,
+     "dev": -0.71
+    }
+   ]
+  },
+  {
+   "time": "17:24",
+   "tx": "G8LDJ",
+   "rx": "OK1HRA",
+   "marked_present": false,
+   "truth": "route",
+   "class": "not a crossing",
+   "short_km": 11623.5,
+   "long_km": 53.1,
+   "ends_km": 11609,
+   "bands": [
+    {
+     "band": 10,
+     "snr": 5,
+     "dev": 0.59
+    }
+   ]
+  },
+  {
+   "time": "17:24",
+   "tx": "VE3LPB",
+   "rx": "KV4TT",
+   "marked_present": true,
+   "truth": "route",
+   "class": "not a crossing",
+   "short_km": 17378.9,
+   "long_km": 10.4,
+   "ends_km": 17388,
+   "bands": [
+    {
+     "band": 14,
+     "snr": -22,
+     "dev": 0.56
+    }
+   ]
+  },
+  {
+   "time": "17:24",
+   "tx": "K4EH",
+   "rx": "W3HH",
+   "marked_present": false,
+   "truth": "route",
+   "class": "not a crossing",
+   "short_km": 18400.1,
+   "long_km": 9.3,
+   "ends_km": 18407,
+   "bands": [
+    {
+     "band": 10,
+     "snr": 4,
+     "dev": 0.52
+    }
+   ]
+  },
+  {
+   "time": "17:24",
+   "tx": "W5NR",
+   "rx": "AC7SM",
+   "marked_present": false,
+   "truth": "route",
+   "class": "long path only",
+   "short_km": 15972,
+   "long_km": 0,
+   "ends_km": 15972,
+   "bands": [
+    {
+     "band": 24,
+     "snr": -22,
+     "dev": -0.43
+    }
+   ]
+  },
+  {
+   "time": "17:24",
+   "tx": "G8LDJ",
+   "rx": "UNLIS",
+   "marked_present": false,
+   "truth": "route",
+   "class": "not a crossing",
+   "short_km": 11465.8,
+   "long_km": 97.2,
+   "ends_km": 11451,
+   "bands": [
+    {
+     "band": 10,
+     "snr": 3,
+     "dev": 0.42
+    }
+   ]
+  },
+  {
+   "time": "17:24",
+   "tx": "AC3SS",
+   "rx": "N2HQI",
+   "marked_present": false,
+   "truth": "route",
+   "class": "not a crossing",
+   "short_km": 17499.7,
+   "long_km": 9.7,
+   "ends_km": 17487,
+   "bands": [
+    {
+     "band": 18,
+     "snr": -24,
+     "dev": -0.39
+    }
+   ]
+  },
+  {
+   "time": "17:24",
+   "tx": "AL7DS",
+   "rx": "KC4GO",
+   "marked_present": false,
+   "truth": "route",
+   "class": "not a crossing",
+   "short_km": 17461,
+   "long_km": 7.7,
+   "ends_km": 17468,
+   "bands": [
+    {
+     "band": 21,
+     "snr": -13,
+     "dev": -0.32
+    }
+   ]
+  },
+  {
+   "time": "17:24",
+   "tx": "KG5QFD",
+   "rx": "W6EXT",
+   "marked_present": false,
+   "truth": "route",
+   "class": "not a crossing",
+   "short_km": 15349.8,
+   "long_km": 14,
+   "ends_km": 15350,
+   "bands": [
+    {
+     "band": 21,
+     "snr": -25,
+     "dev": null
+    }
+   ]
+  },
+  {
+   "time": "17:24",
+   "tx": "KK6BXO",
+   "rx": "KA7OEI-1",
+   "marked_present": false,
+   "truth": "route",
+   "class": "not a crossing",
+   "short_km": 15077.5,
+   "long_km": 101.8,
+   "ends_km": 15075,
+   "bands": [
+    {
+     "band": 7,
+     "snr": -4,
+     "dev": -0.28
+    }
+   ]
+  },
+  {
+   "time": "17:24",
+   "tx": "KG5QFD",
+   "rx": "KFS",
+   "marked_present": false,
+   "truth": "route",
+   "class": "not a crossing",
+   "short_km": 15327.3,
+   "long_km": 13.6,
+   "ends_km": 15327,
+   "bands": [
+    {
+     "band": 21,
+     "snr": -18,
+     "dev": 0.19
+    }
+   ]
+  },
+  {
+   "time": "17:24",
+   "tx": "K4EH",
+   "rx": "WD4AH",
+   "marked_present": false,
+   "truth": "route",
+   "class": "long path only",
+   "short_km": 18406.5,
+   "long_km": 0,
+   "ends_km": 18407,
+   "bands": [
+    {
+     "band": 10,
+     "snr": -5,
+     "dev": -0.19
+    }
+   ]
+  },
+  {
+   "time": "17:24",
+   "tx": "N7DGL",
+   "rx": "KPH",
+   "marked_present": true,
+   "truth": "route",
+   "class": "not a crossing",
+   "short_km": 15261.8,
+   "long_km": 199.9,
+   "ends_km": 15262,
+   "bands": [
+    {
+     "band": 14,
+     "snr": -19,
+     "dev": -0.13
+    }
+   ]
+  },
+  {
+   "time": "17:24",
+   "tx": "N9HZX",
+   "rx": "KC4GO",
+   "marked_present": true,
+   "truth": "route",
+   "class": "not a crossing",
+   "short_km": 17715.6,
+   "long_km": 8.7,
+   "ends_km": 17723,
+   "bands": [
+    {
+     "band": 18,
+     "snr": -19,
+     "dev": -0.06
+    }
+   ]
+  },
+  {
+   "time": "17:24",
+   "tx": "OE3CGG",
+   "rx": "G8NXD",
+   "marked_present": false,
+   "truth": "route",
+   "class": "not a crossing",
+   "short_km": 11370.1,
+   "long_km": 23.5,
+   "ends_km": 11382,
+   "bands": [
+    {
+     "band": 14,
+     "snr": -17,
+     "dev": -1.5
+    }
+   ]
+  },
+  {
+   "time": "17:24",
+   "tx": "HA7AA",
+   "rx": "DK6UG",
+   "marked_present": true,
+   "truth": "route",
+   "class": "not a crossing",
+   "short_km": 11185.5,
+   "long_km": 135.5,
+   "ends_km": 11171,
+   "bands": [
+    {
+     "band": 3,
+     "snr": -17,
+     "dev": 1.36
+    }
+   ]
+  },
+  {
+   "time": "17:24",
+   "tx": "KB0TNG",
+   "rx": "W3HH",
+   "marked_present": false,
+   "truth": "route",
+   "class": "long path only",
+   "short_km": 16939.4,
+   "long_km": 0,
+   "ends_km": 16936,
+   "bands": [
+    {
+     "band": 10,
+     "snr": -8,
+     "dev": -1.05
+    }
+   ]
+  },
+  {
+   "time": "17:24",
+   "tx": "AL7DS",
+   "rx": "N2TAO",
+   "marked_present": false,
+   "truth": "route",
+   "class": "not a crossing",
+   "short_km": 17476.5,
+   "long_km": 35.6,
+   "ends_km": 17468,
+   "bands": [
+    {
+     "band": 21,
+     "snr": -29,
+     "dev": null
+    }
+   ]
+  },
+  {
+   "time": "17:24",
+   "tx": "VE3LPB",
+   "rx": "KF4EAG",
+   "marked_present": false,
+   "truth": "route",
+   "class": "long path only",
+   "short_km": 17378.9,
+   "long_km": 2.4,
+   "ends_km": 17388,
+   "bands": [
+    {
+     "band": 14,
+     "snr": -10,
+     "dev": 0.89
+    }
+   ]
+  },
+  {
+   "time": "17:24",
+   "tx": "K0CFW",
+   "rx": "K4COD",
+   "marked_present": false,
+   "truth": "route",
+   "class": "long path only",
+   "short_km": 16973.6,
+   "long_km": 0,
+   "ends_km": 16972,
+   "bands": [
+    {
+     "band": 14,
+     "snr": -1,
+     "dev": 0.82
+    }
+   ]
+  },
+  {
+   "time": "17:24",
+   "tx": "W7GW",
+   "rx": "KC4GO",
+   "marked_present": true,
+   "truth": "route",
+   "class": "long path only",
+   "short_km": 17419.9,
+   "long_km": 0.4,
+   "ends_km": 17427,
+   "bands": [
+    {
+     "band": 21,
+     "snr": -28,
+     "dev": -1.32
+    }
+   ]
+  },
+  {
+   "time": "17:24",
+   "tx": "W7GW",
+   "rx": "KC4GO",
+   "marked_present": true,
+   "truth": "route",
+   "class": "long path only",
+   "short_km": 17419.9,
+   "long_km": 0.4,
+   "ends_km": 17427,
+   "bands": [
+    {
+     "band": 21,
+     "snr": -28,
+     "dev": -1.32
+    }
+   ]
+  },
+  {
+   "time": "17:24",
+   "tx": "EP2C",
+   "rx": "2E0PYB",
+   "marked_present": true,
+   "truth": "route",
+   "class": "not a crossing",
+   "short_km": 8238.7,
+   "long_km": 33.2,
+   "ends_km": 8224,
+   "bands": [
+    {
+     "band": 14,
+     "snr": -22,
+     "dev": 1.02
+    }
+   ]
+  },
+  {
+   "time": "17:24",
+   "tx": "EP2C",
+   "rx": "2E0PYB",
+   "marked_present": true,
+   "truth": "route",
+   "class": "not a crossing",
+   "short_km": 8238.7,
+   "long_km": 33.2,
+   "ends_km": 8224,
+   "bands": [
+    {
+     "band": 14,
+     "snr": -22,
+     "dev": 1.02
+    }
+   ]
+  },
+  {
+   "time": "17:26",
+   "tx": "AA5GI",
+   "rx": "WA6OUR-K",
+   "marked_present": false,
+   "truth": "route",
+   "class": "not a crossing",
+   "short_km": 15026.5,
+   "long_km": 49.1,
+   "ends_km": 15023,
+   "bands": [
+    {
+     "band": 14,
+     "snr": -30,
+     "dev": null
+    }
+   ]
+  },
+  {
+   "time": "17:26",
+   "tx": "W5NR",
+   "rx": "KPH",
+   "marked_present": true,
+   "truth": "route",
+   "class": "not a crossing",
+   "short_km": 15261.3,
+   "long_km": 13.3,
+   "ends_km": 15261,
+   "bands": [
+    {
+     "band": 28,
+     "snr": -2,
+     "dev": 0.7
+    }
+   ]
+  },
+  {
+   "time": "17:26",
+   "tx": "KG4WVL",
+   "rx": "WX9Z",
+   "marked_present": false,
+   "truth": "route",
+   "class": "not a crossing",
+   "short_km": 17861.9,
+   "long_km": 93.3,
+   "ends_km": 17853,
+   "bands": [
+    {
+     "band": 7,
+     "snr": -28,
+     "dev": null
+    }
+   ]
+  },
+  {
+   "time": "17:26",
+   "tx": "W5ETJ",
+   "rx": "KFS",
+   "marked_present": false,
+   "truth": "route",
+   "class": "not a crossing",
+   "short_km": 15327.7,
+   "long_km": 45.2,
+   "ends_km": 15328,
+   "bands": [
+    {
+     "band": 10,
+     "snr": -23,
+     "dev": -0.66
+    }
+   ]
+  },
+  {
+   "time": "17:26",
+   "tx": "JH3KTL",
+   "rx": "KL7L",
+   "marked_present": true,
+   "truth": "route",
+   "class": "long path only",
+   "short_km": 7044.1,
+   "long_km": 0,
+   "ends_km": 7049,
+   "bands": [
+    {
+     "band": 7,
+     "snr": -24,
+     "dev": null
+    }
+   ]
+  },
+  {
+   "time": "17:26",
+   "tx": "KJ5SX",
+   "rx": "KA7OEI-1",
+   "marked_present": false,
+   "truth": "route",
+   "class": "spot not found"
+  },
+  {
+   "time": "17:26",
+   "tx": "NI5F",
+   "rx": "KL7L",
+   "marked_present": false,
+   "truth": "route",
+   "class": "not a crossing",
+   "short_km": 12940.2,
+   "long_km": 13.5,
+   "ends_km": 12945,
+   "bands": [
+    {
+     "band": 14,
+     "snr": -17,
+     "dev": null
+    }
+   ]
+  },
+  {
+   "time": "17:26",
+   "tx": "N0BKB",
+   "rx": "VE6JY",
+   "marked_present": false,
+   "truth": "route",
+   "class": "not a crossing",
+   "short_km": 15254.8,
+   "long_km": 13.9,
+   "ends_km": 15248,
+   "bands": [
+    {
+     "band": 14,
+     "snr": -15,
+     "dev": 0.55
+    }
+   ]
+  },
+  {
+   "time": "17:26",
+   "tx": "K4RHG",
+   "rx": "KG5ZDA",
+   "marked_present": false,
+   "truth": "route",
+   "class": "not a crossing",
+   "short_km": 17678.7,
+   "long_km": 441,
+   "ends_km": 17677,
+   "bands": [
+    {
+     "band": 14,
+     "snr": -25,
+     "dev": -0.54
+    }
+   ]
+  },
+  {
+   "time": "17:26",
+   "tx": "KG4WVL",
+   "rx": "KC4GO",
+   "marked_present": false,
+   "truth": "route",
+   "class": "not a crossing",
+   "short_km": 18436.6,
+   "long_km": 55.2,
+   "ends_km": 18444,
+   "bands": [
+    {
+     "band": 7,
+     "snr": -23,
+     "dev": -0.5
+    }
+   ]
+  },
+  {
+   "time": "17:26",
+   "tx": "NI5F",
+   "rx": "KV0S",
+   "marked_present": false,
+   "truth": "route",
+   "class": "not a crossing",
+   "short_km": 17502.8,
+   "long_km": 22.3,
+   "ends_km": 17508,
+   "bands": [
+    {
+     "band": 14,
+     "snr": -4,
+     "dev": -0.49
+    }
+   ]
+  },
+  {
+   "time": "17:26",
+   "tx": "LX0QRP",
+   "rx": "G8NXD",
+   "marked_present": false,
+   "truth": "route",
+   "class": "not a crossing",
+   "short_km": 12068,
+   "long_km": 9.7,
+   "ends_km": 12054,
+   "bands": [
+    {
+     "band": 10,
+     "snr": -12,
+     "dev": 0.43
+    }
+   ]
+  },
+  {
+   "time": "17:26",
+   "tx": "KF4HCW",
+   "rx": "WA2ZKD",
+   "marked_present": false,
+   "truth": "route",
+   "class": "not a crossing",
+   "short_km": 17464.6,
+   "long_km": 62.8,
+   "ends_km": 17453,
+   "bands": [
+    {
+     "band": 7,
+     "snr": -9,
+     "dev": null
+    }
+   ]
+  },
+  {
+   "time": "17:26",
+   "tx": "K8LF",
+   "rx": "N2HQI",
+   "marked_present": false,
+   "truth": "route",
+   "class": "not a crossing",
+   "short_km": 17475.3,
+   "long_km": 59.4,
+   "ends_km": 17463,
+   "bands": [
+    {
+     "band": 28,
+     "snr": -16,
+     "dev": 0.4
+    }
+   ]
+  },
+  {
+   "time": "17:26",
+   "tx": "KJ5SZ",
+   "rx": "W7PUA",
+   "marked_present": false,
+   "truth": "route",
+   "class": "not a crossing",
+   "short_km": 15053.1,
+   "long_km": 70.3,
+   "ends_km": 15051,
+   "bands": [
+    {
+     "band": 28,
+     "snr": -5,
+     "dev": -0.36
+    }
+   ]
+  },
+  {
+   "time": "17:26",
+   "tx": "W0QL",
+   "rx": "W5TSU",
+   "marked_present": false,
+   "truth": "route",
+   "class": "not a crossing",
+   "short_km": 16645.3,
+   "long_km": 110.5,
+   "ends_km": 16648,
+   "bands": [
+    {
+     "band": 14,
+     "snr": -24,
+     "dev": -0.32
+    }
+   ]
+  },
+  {
+   "time": "17:26",
+   "tx": "KF4HCW",
+   "rx": "KD2CLR",
+   "marked_present": false,
+   "truth": "route",
+   "class": "long path only",
+   "short_km": 17473.7,
+   "long_km": 0,
+   "ends_km": 17462,
+   "bands": [
+    {
+     "band": 7,
+     "snr": 0,
+     "dev": null
+    }
+   ]
+  },
+  {
+   "time": "17:26",
+   "tx": "AA9GE",
+   "rx": "W3HH",
+   "marked_present": false,
+   "truth": "route",
+   "class": "long path only",
+   "short_km": 17514.3,
+   "long_km": 0,
+   "ends_km": 17516,
+   "bands": [
+    {
+     "band": 21,
+     "snr": -8,
+     "dev": 0.15
+    }
+   ]
+  },
+  {
+   "time": "17:26",
+   "tx": "W5NR",
+   "rx": "KF6ZEO",
+   "marked_present": false,
+   "truth": "route",
+   "class": "long path only",
+   "short_km": 15313,
+   "long_km": 0,
+   "ends_km": 15313,
+   "bands": [
+    {
+     "band": 28,
+     "snr": -25,
+     "dev": -0.15
+    }
+   ]
+  },
+  {
+   "time": "17:26",
+   "tx": "KG5QFD",
+   "rx": "KFS",
+   "marked_present": false,
+   "truth": "route",
+   "class": "not a crossing",
+   "short_km": 15327.5,
+   "long_km": 42.3,
+   "ends_km": 15328,
+   "bands": [
+    {
+     "band": 24,
+     "snr": -17,
+     "dev": -0.04
+    }
+   ]
+  },
+  {
+   "time": "17:26",
+   "tx": "NI5F",
+   "rx": "KV0S",
+   "marked_present": false,
+   "truth": "route",
+   "class": "not a crossing",
+   "short_km": 17502.8,
+   "long_km": 22.3,
+   "ends_km": 17508,
+   "bands": [
+    {
+     "band": 7,
+     "snr": -28,
+     "dev": -1.81
+    }
+   ]
+  },
+  {
+   "time": "17:26",
+   "tx": "KI4NGA",
+   "rx": "N2NOM",
+   "marked_present": true,
+   "truth": "route",
+   "class": "not a crossing",
+   "short_km": 17532.1,
+   "long_km": 241.5,
+   "ends_km": 17543,
+   "bands": [
+    {
+     "band": 18,
+     "snr": -33,
+     "dev": null
+    }
+   ]
+  },
+  {
+   "time": "17:26",
+   "tx": "KG4WVL",
+   "rx": "K9IMM",
+   "marked_present": false,
+   "truth": "route",
+   "class": "not a crossing",
+   "short_km": 17257,
+   "long_km": 185.1,
+   "ends_km": 17249,
+   "bands": [
+    {
+     "band": 7,
+     "snr": -23,
+     "dev": 1.03
+    }
+   ]
+  },
+  {
+   "time": "17:26",
+   "tx": "WB2TNC",
+   "rx": "WS3W",
+   "marked_present": false,
+   "truth": "route",
+   "class": "not a crossing",
+   "short_km": 17893.6,
+   "long_km": 101.5,
+   "ends_km": 17881,
+   "bands": [
+    {
+     "band": 10,
+     "snr": -7,
+     "dev": -0.99
+    }
+   ]
+  },
+  {
+   "time": "17:26",
+   "tx": "KD4EG",
+   "rx": "VE3PRO",
+   "marked_present": false,
+   "truth": "route",
+   "class": "not a crossing",
+   "short_km": 17301.4,
+   "long_km": 21.2,
+   "ends_km": 17290,
+   "bands": [
+    {
+     "band": 14,
+     "snr": -7,
+     "dev": 0.89
+    }
+   ]
+  },
+  {
+   "time": "17:26",
+   "tx": "KJ5SX",
+   "rx": "KK6PR",
+   "marked_present": false,
+   "truth": "route",
+   "class": "spot not found"
+  },
+  {
+   "time": "17:26",
+   "tx": "N9NIC",
+   "rx": "K9DZT",
+   "marked_present": false,
+   "truth": "route",
+   "class": "not a crossing",
+   "short_km": 16941,
+   "long_km": 247.3,
+   "ends_km": 16948,
+   "bands": [
+    {
+     "band": 7,
+     "snr": -6,
+     "dev": 0.85
+    }
+   ]
+  },
+  {
+   "time": "17:26",
+   "tx": "KF4HCW",
+   "rx": "KD2OM",
+   "marked_present": false,
+   "truth": "route",
+   "class": "long path only",
+   "short_km": 17481,
+   "long_km": 0,
+   "ends_km": 17471,
+   "bands": [
+    {
+     "band": 7,
+     "snr": 6,
+     "dev": null
+    }
+   ]
+  },
+  {
+   "time": "17:26",
+   "tx": "AA5GI",
+   "rx": "KL7NA",
+   "marked_present": false,
+   "truth": "route",
+   "class": "not a crossing",
+   "short_km": 15346.3,
+   "long_km": 109,
+   "ends_km": 15343,
+   "bands": [
+    {
+     "band": 14,
+     "snr": -24,
+     "dev": -0.78
+    }
+   ]
+  },
+  {
+   "time": "17:26",
+   "tx": "KK6BXO",
+   "rx": "KA7OEI-1",
+   "marked_present": false,
+   "truth": "route",
+   "class": "not a crossing",
+   "short_km": 15072.8,
+   "long_km": 130.3,
+   "ends_km": 15070,
+   "bands": [
+    {
+     "band": 21,
+     "snr": -27,
+     "dev": -0.75
+    }
+   ]
+  },
+  {
+   "time": "17:26",
+   "tx": "AC0G",
+   "rx": "VE6JY",
+   "marked_present": true,
+   "truth": "route",
+   "class": "long path only",
+   "short_km": 15243.2,
+   "long_km": 1.4,
+   "ends_km": 15248,
+   "bands": [
+    {
+     "band": 14,
+     "snr": -29,
+     "dev": -1.58
+    }
+   ]
+  },
+  {
+   "time": "17:26",
+   "tx": "AC0G",
+   "rx": "VE6JY",
+   "marked_present": true,
+   "truth": "route",
+   "class": "long path only",
+   "short_km": 15243.2,
+   "long_km": 1.4,
+   "ends_km": 15248,
+   "bands": [
+    {
+     "band": 14,
+     "snr": -29,
+     "dev": -1.58
+    }
+   ]
+  },
+  {
+   "time": "18:32",
+   "tx": "K1RAB",
+   "rx": "KPH",
+   "marked_present": true,
+   "truth": "route",
+   "class": "not a crossing",
+   "short_km": 15149.6,
+   "long_km": 162.5,
+   "ends_km": 15152,
+   "bands": [
+    {
+     "band": 18,
+     "snr": -1,
+     "dev": 0.72
+    }
+   ]
+  },
+  {
+   "time": "18:32",
+   "tx": "KO4GBW",
+   "rx": "W7YG",
+   "marked_present": false,
+   "truth": "route",
+   "class": "not a crossing",
+   "short_km": 17378.5,
+   "long_km": 133.9,
+   "ends_km": 17366,
+   "bands": [
+    {
+     "band": 14,
+     "snr": -7,
+     "dev": null
+    }
+   ]
+  },
+  {
+   "time": "18:32",
+   "tx": "KF4JU/4",
+   "rx": "WA2N",
+   "marked_present": false,
+   "truth": "route",
+   "class": "not a crossing",
+   "short_km": 17428.5,
+   "long_km": 4,
+   "ends_km": 17439,
+   "bands": [
+    {
+     "band": 10,
+     "snr": 6,
+     "dev": 0.63
+    }
+   ]
+  },
+  {
+   "time": "18:32",
+   "tx": "KC5MO",
+   "rx": "N1SRC/7",
+   "marked_present": false,
+   "truth": "route",
+   "class": "not a crossing",
+   "short_km": 15366,
+   "long_km": 32.4,
+   "ends_km": 15360,
+   "bands": [
+    {
+     "band": 18,
+     "snr": -22,
+     "dev": -0.53
+    }
+   ]
+  },
+  {
+   "time": "18:32",
+   "tx": "W3DIY",
+   "rx": "N4TTN",
+   "marked_present": false,
+   "truth": "route",
+   "class": "long path only",
+   "short_km": 17039.7,
+   "long_km": 0,
+   "ends_km": 17037,
+   "bands": [
+    {
+     "band": 7,
+     "snr": -25,
+     "dev": -0.51
+    }
+   ]
+  },
+  {
+   "time": "18:32",
+   "tx": "WU4R",
+   "rx": "K9DZT",
+   "marked_present": false,
+   "truth": "route",
+   "class": "not a crossing",
+   "short_km": 16595.2,
+   "long_km": 130.5,
+   "ends_km": 16605,
+   "bands": [
+    {
+     "band": 10,
+     "snr": -21,
+     "dev": -0.5
+    }
+   ]
+  },
+  {
+   "time": "18:32",
+   "tx": "OZ1IDG",
+   "rx": "MM3NDH",
+   "marked_present": false,
+   "truth": "route",
+   "class": "long path only",
+   "short_km": 10835.7,
+   "long_km": 3.6,
+   "ends_km": 10848,
+   "bands": [
+    {
+     "band": 3,
+     "snr": -18,
+     "dev": -0.48
+    }
+   ]
+  },
+  {
+   "time": "18:32",
+   "tx": "W0BX",
+   "rx": "AA7NM",
+   "marked_present": false,
+   "truth": "route",
+   "class": "not a crossing",
+   "short_km": 14686.1,
+   "long_km": 220.3,
+   "ends_km": 14691,
+   "bands": [
+    {
+     "band": 10,
+     "snr": -21,
+     "dev": 0.31
+    }
+   ]
+  },
+  {
+   "time": "18:32",
+   "tx": "N8VZ",
+   "rx": "KG4LQW",
+   "marked_present": false,
+   "truth": "route",
+   "class": "not a crossing",
+   "short_km": 17044.9,
+   "long_km": 303.9,
+   "ends_km": 17032,
+   "bands": [
+    {
+     "band": 14,
+     "snr": -8,
+     "dev": -0.22
+    }
+   ]
+  },
+  {
+   "time": "18:32",
+   "tx": "N5ATH",
+   "rx": "HP1COO",
+   "marked_present": false,
+   "truth": "route",
+   "class": "long path only",
+   "short_km": 17641.2,
+   "long_km": 0,
+   "ends_km": 17640,
+   "bands": [
+    {
+     "band": 18,
+     "snr": -21,
+     "dev": 0.1
+    }
+   ]
+  },
+  {
+   "time": "18:32",
+   "tx": "KR4VJ",
+   "rx": "VA3ROM",
+   "marked_present": false,
+   "truth": "route",
+   "class": "not a crossing",
+   "short_km": 16004.8,
+   "long_km": 19,
+   "ends_km": 15993,
+   "bands": [
+    {
+     "band": 7,
+     "snr": -13,
+     "dev": -0.07
+    }
+   ]
+  },
+  {
+   "time": "18:32",
+   "tx": "N8VZ",
+   "rx": "W7YG",
+   "marked_present": false,
+   "truth": "route",
+   "class": "not a crossing",
+   "short_km": 17044.9,
+   "long_km": 105.2,
+   "ends_km": 17032,
+   "bands": [
+    {
+     "band": 14,
+     "snr": -6,
+     "dev": -0.04
+    }
+   ]
+  },
+  {
+   "time": "18:32",
+   "tx": "PA3HHO",
+   "rx": "PA1JMS",
+   "marked_present": false,
+   "truth": "route",
+   "class": "not a crossing",
+   "short_km": 11200.8,
+   "long_km": 79.1,
+   "ends_km": 11214,
+   "bands": [
+    {
+     "band": 3,
+     "snr": -11,
+     "dev": 0.03
+    }
+   ]
+  },
+  {
+   "time": "18:32",
+   "tx": "KI5GRD",
+   "rx": "HERMES-LITE",
+   "marked_present": false,
+   "truth": "route",
+   "class": "long path only",
+   "short_km": 14803,
+   "long_km": 0,
+   "ends_km": 14807,
+   "bands": [
+    {
+     "band": 28,
+     "snr": -17,
+     "dev": -1.62
+    }
+   ]
+  },
+  {
+   "time": "18:32",
+   "tx": "KI5GRD",
+   "rx": "KF7PRQ",
+   "marked_present": false,
+   "truth": "route",
+   "class": "long path only",
+   "short_km": 14767.3,
+   "long_km": 0,
+   "ends_km": 14762,
+   "bands": [
+    {
+     "band": 28,
+     "snr": -24,
+     "dev": -1.6
+    }
+   ]
+  },
+  {
+   "time": "18:32",
+   "tx": "OK2SAM",
+   "rx": "2E0PYB",
+   "marked_present": true,
+   "truth": "route",
+   "class": "not a crossing",
+   "short_km": 10285.7,
+   "long_km": 5.2,
+   "ends_km": 10298,
+   "bands": [
+    {
+     "band": 7,
+     "snr": -16,
+     "dev": 1.53
+    }
+   ]
+  },
+  {
+   "time": "18:32",
+   "tx": "2E0EUI",
+   "rx": "YO8STB",
+   "marked_present": false,
+   "truth": "route",
+   "class": "long path only",
+   "short_km": 9556.7,
+   "long_km": 0,
+   "ends_km": 9559,
+   "bands": [
+    {
+     "band": 14,
+     "snr": -16,
+     "dev": 1.41
+    }
+   ]
+  },
+  {
+   "time": "18:32",
+   "tx": "OK2SAM",
+   "rx": "SWL1/JO21",
+   "marked_present": true,
+   "truth": "route",
+   "class": "not a crossing",
+   "short_km": 10285.7,
+   "long_km": 12.1,
+   "ends_km": 10298,
+   "bands": [
+    {
+     "band": 7,
+     "snr": -24,
+     "dev": -0.83
+    }
+   ]
+  },
+  {
+   "time": "18:32",
+   "tx": "KC5MO",
+   "rx": "KA7OEI-1",
+   "marked_present": true,
+   "truth": "route",
+   "class": "long path only",
+   "short_km": 15719.6,
+   "long_km": 0,
+   "ends_km": 15717,
+   "bands": [
+    {
+     "band": 18,
+     "snr": -3,
+     "dev": 1.53
+    }
+   ]
+  },
+  {
+   "time": "18:32",
+   "tx": "KC5MO",
+   "rx": "KA7OEI-1",
+   "marked_present": true,
+   "truth": "route",
+   "class": "long path only",
+   "short_km": 15719.6,
+   "long_km": 0,
+   "ends_km": 15717,
+   "bands": [
+    {
+     "band": 18,
+     "snr": -3,
+     "dev": 1.53
+    }
+   ]
+  },
+  {
+   "time": "18:34",
+   "tx": "HP1PCR",
+   "rx": "KFS",
+   "marked_present": false,
+   "truth": "route",
+   "class": "not a crossing",
+   "short_km": 15228.7,
+   "long_km": 36,
+   "ends_km": 15226,
+   "bands": [
+    {
+     "band": 21,
+     "snr": -14,
+     "dev": -0.58
+    }
+   ]
+  },
+  {
+   "time": "18:34",
+   "tx": "HP1PCR",
+   "rx": "KPH",
+   "marked_present": false,
+   "truth": "route",
+   "class": "not a crossing",
+   "short_km": 15149.1,
+   "long_km": 41.8,
+   "ends_km": 15146,
+   "bands": [
+    {
+     "band": 21,
+     "snr": -14,
+     "dev": -0.26
+    }
+   ]
+  },
+  {
+   "time": "18:34",
+   "tx": "WU4R",
+   "rx": "K9DZT",
+   "marked_present": true,
+   "truth": "route",
+   "class": "not a crossing",
+   "short_km": 16571.6,
+   "long_km": 111.9,
+   "ends_km": 16582,
+   "bands": [
+    {
+     "band": 14,
+     "snr": -4,
+     "dev": 0.69
+    }
+   ]
+  },
+  {
+   "time": "18:34",
+   "tx": "KI4NGA",
+   "rx": "KC3OTC",
+   "marked_present": false,
+   "truth": "route",
+   "class": "not a crossing",
+   "short_km": 16770.3,
+   "long_km": 418.7,
+   "ends_km": 16782,
+   "bands": [
+    {
+     "band": 10,
+     "snr": -9,
+     "dev": 0.65
+    }
+   ]
+  },
+  {
+   "time": "18:34",
+   "tx": "HP1PCR",
+   "rx": "WA5DJJ",
+   "marked_present": false,
+   "truth": "route",
+   "class": "not a crossing",
+   "short_km": 16744,
+   "long_km": 65.2,
+   "ends_km": 16740,
+   "bands": [
+    {
+     "band": 21,
+     "snr": -21,
+     "dev": -0.61
+    }
+   ]
+  },
+  {
+   "time": "18:34",
+   "tx": "KC5MO",
+   "rx": "KA7OEI-1",
+   "marked_present": false,
+   "truth": "route",
+   "class": "not a crossing",
+   "short_km": 15711.1,
+   "long_km": 20.6,
+   "ends_km": 15705,
+   "bands": [
+    {
+     "band": 21,
+     "snr": -14,
+     "dev": 0.46
+    }
+   ]
+  },
+  {
+   "time": "18:34",
+   "tx": "WB2TNC",
+   "rx": "N2NOM",
+   "marked_present": false,
+   "truth": "route",
+   "class": "not a crossing",
+   "short_km": 16638.8,
+   "long_km": 24.5,
+   "ends_km": 16624,
+   "bands": [
+    {
+     "band": 10,
+     "snr": 1,
+     "dev": -0.35
+    }
+   ]
+  },
+  {
+   "time": "18:34",
+   "tx": "HP1GDP",
+   "rx": "KFS",
+   "marked_present": false,
+   "truth": "route",
+   "class": "not a crossing",
+   "short_km": 15228.7,
+   "long_km": 36,
+   "ends_km": 15226,
+   "bands": [
+    {
+     "band": 21,
+     "snr": -16,
+     "dev": 0.34
+    }
+   ]
+  },
+  {
+   "time": "18:34",
+   "tx": "HP1GDP",
+   "rx": "KPH",
+   "marked_present": false,
+   "truth": "route",
+   "class": "not a crossing",
+   "short_km": 15149.1,
+   "long_km": 41.8,
+   "ends_km": 15146,
+   "bands": [
+    {
+     "band": 21,
+     "snr": -18,
+     "dev": 0.29
+    }
+   ]
+  },
+  {
+   "time": "18:34",
+   "tx": "N5ATH",
+   "rx": "HP1COO",
+   "marked_present": false,
+   "truth": "route",
+   "class": "not a crossing",
+   "short_km": 17634.5,
+   "long_km": 15.8,
+   "ends_km": 17629,
+   "bands": [
+    {
+     "band": 21,
+     "snr": -21,
+     "dev": 0.29
+    }
+   ]
+  },
+  {
+   "time": "18:34",
+   "tx": "WU4R",
+   "rx": "KD9KHZ",
+   "marked_present": false,
+   "truth": "route",
+   "class": "not a crossing",
+   "short_km": 16567,
+   "long_km": 114.1,
+   "ends_km": 16577,
+   "bands": [
+    {
+     "band": 14,
+     "snr": 4,
+     "dev": 0.22
+    }
+   ]
+  },
+  {
+   "time": "18:34",
+   "tx": "F6KPL",
+   "rx": "DJ6DK",
+   "marked_present": false,
+   "truth": "route",
+   "class": "not a crossing",
+   "short_km": 10925.9,
+   "long_km": 80.5,
+   "ends_km": 10939,
+   "bands": [
+    {
+     "band": 7,
+     "snr": -8,
+     "dev": null
+    }
+   ]
+  },
+  {
+   "time": "18:34",
+   "tx": "OK2SAM",
+   "rx": "2E0PYB",
+   "marked_present": true,
+   "truth": "route",
+   "class": "long path only",
+   "short_km": 10255.4,
+   "long_km": 1.4,
+   "ends_km": 10268,
+   "bands": [
+    {
+     "band": 10,
+     "snr": -22,
+     "dev": -1.67
+    }
+   ]
+  },
+  {
+   "time": "18:34",
+   "tx": "OK2SAM",
+   "rx": "SWL1/JO21",
+   "marked_present": true,
+   "truth": "route",
+   "class": "not a crossing",
+   "short_km": 10255.4,
+   "long_km": 8.3,
+   "ends_km": 10268,
+   "bands": [
+    {
+     "band": 10,
+     "snr": -25,
+     "dev": -1.2
+    }
+   ]
+  },
+  {
+   "time": "18:34",
+   "tx": "K4RHG",
+   "rx": "WA3TTS",
+   "marked_present": true,
+   "truth": "route",
+   "class": "not a crossing",
+   "short_km": 16885.7,
+   "long_km": 122.6,
+   "ends_km": 16872,
+   "bands": [
+    {
+     "band": 14,
+     "snr": -14,
+     "dev": 0.99
+    }
+   ]
+  },
+  {
+   "time": "18:34",
+   "tx": "WU4R",
+   "rx": "K9DZT/R",
+   "marked_present": true,
+   "truth": "route",
+   "class": "not a crossing",
+   "short_km": 16633.9,
+   "long_km": 182.8,
+   "ends_km": 16622,
+   "bands": [
+    {
+     "band": 14,
+     "snr": -16,
+     "dev": 0.81
+    }
+   ]
+  },
+  {
+   "time": "18:34",
+   "tx": "HP1PCR",
+   "rx": "K6PZB",
+   "marked_present": false,
+   "truth": "route",
+   "class": "not a crossing",
+   "short_km": 15140,
+   "long_km": 46,
+   "ends_km": 15137,
+   "bands": [
+    {
+     "band": 21,
+     "snr": -28,
+     "dev": null
+    }
+   ]
+  },
+  {
+   "time": "18:34",
+   "tx": "HP1PCR",
+   "rx": "K6PZB",
+   "marked_present": false,
+   "truth": "route",
+   "class": "not a crossing",
+   "short_km": 15140,
+   "long_km": 46,
+   "ends_km": 15137,
+   "bands": [
+    {
+     "band": 21,
+     "snr": -28,
+     "dev": null
+    }
+   ]
+  },
+  {
+   "time": "18:34",
+   "tx": "F6KPL",
+   "rx": "DK2DB",
+   "marked_present": false,
+   "truth": "route",
+   "class": "not a crossing",
+   "short_km": 10925.9,
+   "long_km": 80.5,
+   "ends_km": 10939,
+   "bands": [
+    {
+     "band": 7,
+     "snr": 1,
+     "dev": 0.79
+    }
+   ]
+  },
+  {
+   "time": "18:34",
+   "tx": "F6KPL",
+   "rx": "DK2DB",
+   "marked_present": false,
+   "truth": "route",
+   "class": "not a crossing",
+   "short_km": 10925.9,
+   "long_km": 80.5,
+   "ends_km": 10939,
+   "bands": [
+    {
+     "band": 7,
+     "snr": 1,
+     "dev": 0.79
+    }
+   ]
+  },
+  {
+   "time": "18:36",
+   "tx": "AF7XZ-1",
+   "rx": "KFS",
+   "marked_present": true,
+   "truth": "route",
+   "class": "spot not found"
+  },
+  {
+   "time": "18:36",
+   "tx": "WB0OEW",
+   "rx": "KFS",
+   "marked_present": true,
+   "truth": "route",
+   "class": "long path only",
+   "short_km": 15220.4,
+   "long_km": 0,
+   "ends_km": 15220,
+   "bands": [
+    {
+     "band": 14,
+     "snr": 5,
+     "dev": -0.08
+    }
+   ]
+  },
+  {
+   "time": "18:36",
+   "tx": "OZ7IT",
+   "rx": "MM3NDH",
+   "marked_present": true,
+   "truth": "route",
+   "class": "not a crossing",
+   "short_km": 10763.3,
+   "long_km": 12.9,
+   "ends_km": 10776,
+   "bands": [
+    {
+     "band": 10,
+     "snr": 1,
+     "dev": 0.71
+    }
+   ]
+  },
+  {
+   "time": "18:36",
+   "tx": "HP1PCR",
+   "rx": "KFS",
+   "marked_present": true,
+   "truth": "route",
+   "class": "not a crossing",
+   "short_km": 15223.2,
+   "long_km": 66.2,
+   "ends_km": 15220,
+   "bands": [
+    {
+     "band": 24,
+     "snr": -16,
+     "dev": 0.66
+    }
+   ]
+  },
+  {
+   "time": "18:36",
+   "tx": "2E0EUI",
+   "rx": "YO8STB",
+   "marked_present": true,
+   "truth": "route",
+   "class": "not a crossing",
+   "short_km": 9513.8,
+   "long_km": 5.5,
+   "ends_km": 9499,
+   "bands": [
+    {
+     "band": 14,
+     "snr": -21,
+     "dev": -0.4
+    }
+   ]
+  },
+  {
+   "time": "18:36",
+   "tx": "HP1PCR",
+   "rx": "KPH",
+   "marked_present": false,
+   "truth": "route",
+   "class": "not a crossing",
+   "short_km": 15143.3,
+   "long_km": 71.9,
+   "ends_km": 15140,
+   "bands": [
+    {
+     "band": 24,
+     "snr": -5,
+     "dev": 2.63
+    }
+   ]
+  },
+  {
+   "time": "18:36",
+   "tx": "OK2SAM",
+   "rx": "SWL1/JO21",
+   "marked_present": false,
+   "truth": "route",
+   "class": "not a crossing",
+   "short_km": 10237.7,
+   "long_km": 6.2,
+   "ends_km": 10238,
+   "bands": [
+    {
+     "band": 10,
+     "snr": -26,
+     "dev": -1.37
+    }
+   ]
+  },
+  {
+   "time": "18:36",
+   "tx": "HP1GDP",
+   "rx": "KFS",
+   "marked_present": false,
+   "truth": "route",
+   "class": "not a crossing",
+   "short_km": 15223.2,
+   "long_km": 66.2,
+   "ends_km": 15220,
+   "bands": [
+    {
+     "band": 24,
+     "snr": -21,
+     "dev": null
+    }
+   ]
+  },
+  {
+   "time": "18:36",
+   "tx": "WA5CB",
+   "rx": "W3LLA",
+   "marked_present": true,
+   "truth": "route",
+   "class": "not a crossing",
+   "short_km": 16200.2,
+   "long_km": 261.6,
+   "ends_km": 16204,
+   "bands": [
+    {
+     "band": 10,
+     "snr": -13,
+     "dev": -1.24
+    }
+   ]
+  },
+  {
+   "time": "18:36",
+   "tx": "EI7II",
+   "rx": "DF1DR",
+   "marked_present": true,
+   "truth": "route",
+   "class": "long path only",
+   "short_km": 11022.1,
+   "long_km": 2.5,
+   "ends_km": 11022,
+   "bands": [
+    {
+     "band": 7,
+     "snr": -23,
+     "dev": -1.05
+    }
+   ]
+  },
+  {
+   "time": "18:36",
+   "tx": "OK2SAM",
+   "rx": "2E0PYB",
+   "marked_present": true,
+   "truth": "route",
+   "class": "long path only",
+   "short_km": 10245.3,
+   "long_km": 0,
+   "ends_km": 10238,
+   "bands": [
+    {
+     "band": 10,
+     "snr": -10,
+     "dev": 0.99
+    }
+   ]
+  },
+  {
+   "time": "18:36",
+   "tx": "KD4EG",
+   "rx": "KC4GO",
+   "marked_present": true,
+   "truth": "route",
+   "class": "long path only",
+   "short_km": 17199.5,
+   "long_km": 0,
+   "ends_km": 17204,
+   "bands": [
+    {
+     "band": 14,
+     "snr": -24,
+     "dev": 1.97
+    }
+   ]
+  },
+  {
+   "time": "18:36",
+   "tx": "KD4EG",
+   "rx": "KC4GO",
+   "marked_present": true,
+   "truth": "route",
+   "class": "long path only",
+   "short_km": 17199.5,
+   "long_km": 0,
+   "ends_km": 17204,
+   "bands": [
+    {
+     "band": 14,
+     "snr": -24,
+     "dev": 1.97
+    }
+   ]
+  },
+  {
+   "time": "18:38",
+   "tx": "K6SGW",
+   "rx": "WB0OEW",
+   "marked_present": true,
+   "truth": "route",
+   "class": "long path only",
+   "short_km": 15248.2,
+   "long_km": 0,
+   "ends_km": 15248,
+   "bands": [
+    {
+     "band": 18,
+     "snr": -6,
+     "dev": null
+    }
+   ]
+  },
+  {
+   "time": "18:38",
+   "tx": "VE3LPB",
+   "rx": "W4PPZ",
+   "marked_present": false,
+   "truth": "route",
+   "class": "not a crossing",
+   "short_km": 16458.9,
+   "long_km": 45.5,
+   "ends_km": 16446,
+   "bands": [
+    {
+     "band": 14,
+     "snr": -15,
+     "dev": null
+    }
+   ]
+  },
+  {
+   "time": "18:38",
+   "tx": "EI7II",
+   "rx": "DF1DR",
+   "marked_present": true,
+   "truth": "route",
+   "class": "long path only",
+   "short_km": 11006.9,
+   "long_km": 3.1,
+   "ends_km": 10992,
+   "bands": [
+    {
+     "band": 10,
+     "snr": -16,
+     "dev": 0.33
+    }
+   ]
+  },
+  {
+   "time": "18:38",
+   "tx": "W7GW",
+   "rx": "N4WGY",
+   "marked_present": false,
+   "truth": "route",
+   "class": "not a crossing",
+   "short_km": 16670,
+   "long_km": 9.6,
+   "ends_km": 16660,
+   "bands": [
+    {
+     "band": 14,
+     "snr": -24,
+     "dev": -0.3
+    }
+   ]
+  },
+  {
+   "time": "18:38",
+   "tx": "AF7XZ-1",
+   "rx": "KFS",
+   "marked_present": false,
+   "truth": "route",
+   "class": "spot not found"
+  },
+  {
+   "time": "18:38",
+   "tx": "WA5CB",
+   "rx": "W3LLA",
+   "marked_present": false,
+   "truth": "route",
+   "class": "not a crossing",
+   "short_km": 16190.3,
+   "long_km": 233.2,
+   "ends_km": 16194,
+   "bands": [
+    {
+     "band": 14,
+     "snr": -11,
+     "dev": -1.24
+    }
+   ]
+  },
+  {
+   "time": "18:38",
+   "tx": "G0PKT",
+   "rx": "DC5AL-R",
+   "marked_present": false,
+   "truth": "route",
+   "class": "not a crossing",
+   "short_km": 11011.7,
+   "long_km": 40.1,
+   "ends_km": 11025,
+   "bands": [
+    {
+     "band": 10,
+     "snr": -27,
+     "dev": -1.18
+    }
+   ]
+  },
+  {
+   "time": "18:38",
+   "tx": "W5NR",
+   "rx": "KE8KOR",
+   "marked_present": true,
+   "truth": "route",
+   "class": "long path only",
+   "short_km": 14547.5,
+   "long_km": 0,
+   "ends_km": 14546,
+   "bands": [
+    {
+     "band": 14,
+     "snr": -24,
+     "dev": null
+    }
+   ]
+  },
+  {
+   "time": "18:38",
+   "tx": "WE5Q",
+   "rx": "W7PUA",
+   "marked_present": false,
+   "truth": "route",
+   "class": "not a crossing",
+   "short_km": 14768,
+   "long_km": 138.1,
+   "ends_km": 14770,
+   "bands": [
+    {
+     "band": 28,
+     "snr": -15,
+     "dev": null
+    }
+   ]
+  },
+  {
+   "time": "18:38",
+   "tx": "KB8EZX",
+   "rx": "KG4LQW",
+   "marked_present": false,
+   "truth": "route",
+   "class": "not a crossing",
+   "short_km": 16747.4,
+   "long_km": 4.8,
+   "ends_km": 16735,
+   "bands": [
+    {
+     "band": 14,
+     "snr": -21,
+     "dev": -2.05
+    }
+   ]
+  },
+  {
+   "time": "18:38",
+   "tx": "KB8EZX",
+   "rx": "KG4LQW",
+   "marked_present": false,
+   "truth": "route",
+   "class": "not a crossing",
+   "short_km": 16747.4,
+   "long_km": 4.8,
+   "ends_km": 16735,
+   "bands": [
+    {
+     "band": 14,
+     "snr": -21,
+     "dev": -2.05
+    }
+   ]
+  }
+ ],
+ "summary": {
+  "present_lt1nmi_by_class": {
+   "not a crossing": 62,
+   "link ends near the aircraft": 11,
+   "long path only": 31,
+   "spot not found": 6
+  },
+  "absent_by_class": {
+   "spot not found": 35,
+   "long path only": 24,
+   "not a crossing": 75
+  },
+  "rows": 244,
+  "true_crossings_not_in_table": 361
+ },
+ "missing": [
+  {
+   "time": "15:08",
+   "tx": "AC3SS",
+   "rx": "W3ENR",
+   "band": 7,
+   "arc": "long",
+   "d_km": 0,
+   "truth": "dense",
+   "dev": 0.97
+  },
+  {
+   "time": "15:08",
+   "tx": "AL7DS",
+   "rx": "W7PUA",
+   "band": 21,
+   "arc": "long",
+   "d_km": 1.1,
+   "truth": "dense",
+   "dev": -0.35
+  },
+  {
+   "time": "15:08",
+   "tx": "DB7MY",
+   "rx": "F4VTQ",
+   "band": 7,
+   "arc": "long",
+   "d_km": 0,
+   "truth": "dense",
+   "dev": 1.45
+  },
+  {
+   "time": "15:08",
+   "tx": "DC0DX",
+   "rx": "DL0HOT/2",
+   "band": -1,
+   "arc": "long",
+   "d_km": 0,
+   "truth": "dense",
+   "dev": null
+  },
+  {
+   "time": "15:08",
+   "tx": "DG5CW",
+   "rx": "ON3URE",
+   "band": 10,
+   "arc": "long",
+   "d_km": 0,
+   "truth": "dense",
+   "dev": null
+  },
+  {
+   "time": "15:08",
+   "tx": "F6KPL",
+   "rx": "F4VTQ",
+   "band": 7,
+   "arc": "long",
+   "d_km": 2.65,
+   "truth": "dense",
+   "dev": 0.53
+  },
+  {
+   "time": "15:08",
+   "tx": "G0MBA",
+   "rx": "PA11568",
+   "band": 10,
+   "arc": "long",
+   "d_km": 0,
+   "truth": "dense",
+   "dev": null
+  },
+  {
+   "time": "15:08",
+   "tx": "G0PKT",
+   "rx": "DC5AL-R",
+   "band": 10,
+   "arc": "long",
+   "d_km": 0.45,
+   "truth": "dense",
+   "dev": 0.63
+  },
+  {
+   "time": "15:08",
+   "tx": "G0PKT",
+   "rx": "DL6OW-MH",
+   "band": 10,
+   "arc": "long",
+   "d_km": 0.78,
+   "truth": "dense",
+   "dev": 0.34
+  },
+  {
+   "time": "15:08",
+   "tx": "G0PKT",
+   "rx": "G8LCO",
+   "band": 28,
+   "arc": "long",
+   "d_km": 0,
+   "truth": "dense",
+   "dev": 0.97
+  },
+  {
+   "time": "15:08",
+   "tx": "G4CAO",
+   "rx": "OK1HRA",
+   "band": 14,
+   "arc": "long",
+   "d_km": 1.01,
+   "truth": "dense",
+   "dev": 0.16
+  },
+  {
+   "time": "15:08",
+   "tx": "G4VNM",
+   "rx": "DL3EL",
+   "band": 14,
+   "arc": "long",
+   "d_km": 0,
+   "truth": "dense",
+   "dev": null
+  },
+  {
+   "time": "15:08",
+   "tx": "G7GYP",
+   "rx": "DF1DR",
+   "band": 14,
+   "arc": "long",
+   "d_km": 3.62,
+   "truth": "dense",
+   "dev": 0.44
+  },
+  {
+   "time": "15:08",
+   "tx": "G8LDJ",
+   "rx": "PA11568",
+   "band": 10,
+   "arc": "long",
+   "d_km": 0,
+   "truth": "dense",
+   "dev": 0.15
+  },
+  {
+   "time": "15:08",
+   "tx": "KB0TNG",
+   "rx": "K3AV",
+   "band": 10,
+   "arc": "long",
+   "d_km": 0,
+   "truth": "dense",
+   "dev": -0.75
+  },
+  {
+   "time": "15:08",
+   "tx": "KC0RF",
+   "rx": "KV0S",
+   "band": 7,
+   "arc": "long",
+   "d_km": 2.43,
+   "truth": "dense",
+   "dev": null
+  },
+  {
+   "time": "15:08",
+   "tx": "N2TAO",
+   "rx": "WA5DJJ",
+   "band": 21,
+   "arc": "long",
+   "d_km": 0,
+   "truth": "dense",
+   "dev": -0.16
+  },
+  {
+   "time": "15:08",
+   "tx": "VK6LB",
+   "rx": "ZL4CAT",
+   "band": 10,
+   "arc": "short",
+   "d_km": 3.05,
+   "truth": "dense",
+   "dev": 0.82
+  },
+  {
+   "time": "15:08",
+   "tx": "W0VI",
+   "rx": "N8CVW",
+   "band": 10,
+   "arc": "long",
+   "d_km": 0.09,
+   "truth": "dense",
+   "dev": -1.13
+  },
+  {
+   "time": "15:08",
+   "tx": "WB8ZLK",
+   "rx": "K9DZT",
+   "band": 7,
+   "arc": "long",
+   "d_km": 2.07,
+   "truth": "dense",
+   "dev": -0.66
+  },
+  {
+   "time": "15:10",
+   "tx": "AC3SS",
+   "rx": "N0NAS",
+   "band": 18,
+   "arc": "long",
+   "d_km": 0,
+   "truth": "dense",
+   "dev": 0.19
+  },
+  {
+   "time": "15:10",
+   "tx": "DK9MS",
+   "rx": "M5SB",
+   "band": 7,
+   "arc": "long",
+   "d_km": 3.59,
+   "truth": "dense",
+   "dev": 0.5
+  },
+  {
+   "time": "15:10",
+   "tx": "DL8KM",
+   "rx": "G4ZKK",
+   "band": 14,
+   "arc": "long",
+   "d_km": 0.27,
+   "truth": "dense",
+   "dev": null
+  },
+  {
+   "time": "15:10",
+   "tx": "DL8KM",
+   "rx": "G6UQZ",
+   "band": 14,
+   "arc": "long",
+   "d_km": 0,
+   "truth": "dense",
+   "dev": null
+  },
+  {
+   "time": "15:10",
+   "tx": "G7GYP",
+   "rx": "DF1DR",
+   "band": 14,
+   "arc": "long",
+   "d_km": 0,
+   "truth": "dense",
+   "dev": 0.08
+  },
+  {
+   "time": "15:10",
+   "tx": "K4HAS",
+   "rx": "K9REO",
+   "band": 14,
+   "arc": "long",
+   "d_km": 3.22,
+   "truth": "dense",
+   "dev": -1.68
+  },
+  {
+   "time": "15:10",
+   "tx": "K4HAS",
+   "rx": "KD0KYA",
+   "band": 14,
+   "arc": "long",
+   "d_km": 3.2,
+   "truth": "dense",
+   "dev": null
+  },
+  {
+   "time": "15:10",
+   "tx": "K9DID",
+   "rx": "AA7NM",
+   "band": 18,
+   "arc": "long",
+   "d_km": 0,
+   "truth": "dense",
+   "dev": null
+  },
+  {
+   "time": "15:10",
+   "tx": "KC0RF",
+   "rx": "KV0S",
+   "band": 14,
+   "arc": "long",
+   "d_km": 0,
+   "truth": "dense",
+   "dev": null
+  },
+  {
+   "time": "15:10",
+   "tx": "KD2VMS",
+   "rx": "VE3CUB",
+   "band": 7,
+   "arc": "long",
+   "d_km": 0,
+   "truth": "dense",
+   "dev": null
+  },
+  {
+   "time": "15:10",
+   "tx": "N1XK",
+   "rx": "KK6PR",
+   "band": 10,
+   "arc": "long",
+   "d_km": 0,
+   "truth": "dense",
+   "dev": 0.15
+  },
+  {
+   "time": "15:10",
+   "tx": "N6UA",
+   "rx": "W9JUN",
+   "band": 14,
+   "arc": "long",
+   "d_km": 0,
+   "truth": "dense",
+   "dev": null
+  },
+  {
+   "time": "15:10",
+   "tx": "N7XGR",
+   "rx": "KD0HFC",
+   "band": 10,
+   "arc": "long",
+   "d_km": 0,
+   "truth": "dense",
+   "dev": -0.36
+  },
+  {
+   "time": "15:10",
+   "tx": "NJ6E",
+   "rx": "AC0G",
+   "band": 14,
+   "arc": "long",
+   "d_km": 0.97,
+   "truth": "dense",
+   "dev": -0.78
+  },
+  {
+   "time": "15:10",
+   "tx": "W5OXC",
+   "rx": "WA5DJJ",
+   "band": 7,
+   "arc": "long",
+   "d_km": 1.4,
+   "truth": "dense",
+   "dev": 0.2
+  },
+  {
+   "time": "15:10",
+   "tx": "W9VW",
+   "rx": "WD4IMI",
+   "band": 14,
+   "arc": "long",
+   "d_km": 0,
+   "truth": "dense",
+   "dev": null
+  },
+  {
+   "time": "15:10",
+   "tx": "WB8SCG",
+   "rx": "W8ECB",
+   "band": 14,
+   "arc": "long",
+   "d_km": 0,
+   "truth": "dense",
+   "dev": null
+  },
+  {
+   "time": "15:12",
+   "tx": "AC9YY",
+   "rx": "HERMES-LITE",
+   "band": 14,
+   "arc": "long",
+   "d_km": 0,
+   "truth": "dense",
+   "dev": 1.67
+  },
+  {
+   "time": "15:12",
+   "tx": "AJ4FW",
+   "rx": "KA7OEI",
+   "band": 18,
+   "arc": "long",
+   "d_km": 0,
+   "truth": "dense",
+   "dev": 0.04
+  },
+  {
+   "time": "15:12",
+   "tx": "AJ4FW",
+   "rx": "N6GN/K",
+   "band": 18,
+   "arc": "long",
+   "d_km": 0,
+   "truth": "dense",
+   "dev": -1.23
+  },
+  {
+   "time": "15:12",
+   "tx": "AJ4FW",
+   "rx": "N7YRJ",
+   "band": 18,
+   "arc": "long",
+   "d_km": 0,
+   "truth": "dense",
+   "dev": 0.99
+  },
+  {
+   "time": "15:12",
+   "tx": "DL4DTL",
+   "rx": "DL0PF",
+   "band": 10,
+   "arc": "long",
+   "d_km": 2.93,
+   "truth": "dense",
+   "dev": 0.85
+  },
+  {
+   "time": "15:12",
+   "tx": "DM1AC",
+   "rx": "G4PCI",
+   "band": 14,
+   "arc": "long",
+   "d_km": 3.69,
+   "truth": "dense",
+   "dev": null
+  },
+  {
+   "time": "15:12",
+   "tx": "F6KPL",
+   "rx": "DK1KW",
+   "band": 14,
+   "arc": "long",
+   "d_km": 3.32,
+   "truth": "dense",
+   "dev": null
+  },
+  {
+   "time": "15:12",
+   "tx": "K4HAS",
+   "rx": "WA9FIO",
+   "band": 14,
+   "arc": "long",
+   "d_km": 0,
+   "truth": "dense",
+   "dev": -0.96
+  },
+  {
+   "time": "15:12",
+   "tx": "K4PQC",
+   "rx": "WA5DJJ",
+   "band": 21,
+   "arc": "long",
+   "d_km": 0,
+   "truth": "dense",
+   "dev": null
+  },
+  {
+   "time": "15:12",
+   "tx": "KV4XY",
+   "rx": "KB6C/6",
+   "band": 10,
+   "arc": "long",
+   "d_km": 0,
+   "truth": "dense",
+   "dev": null
+  },
+  {
+   "time": "15:12",
+   "tx": "N3CX",
+   "rx": "VE6JY",
+   "band": 18,
+   "arc": "long",
+   "d_km": 0,
+   "truth": "dense",
+   "dev": null
+  },
+  {
+   "time": "15:12",
+   "tx": "N7LUF",
+   "rx": "K9DZT",
+   "band": 14,
+   "arc": "long",
+   "d_km": 1.7,
+   "truth": "dense",
+   "dev": 1.69
+  },
+  {
+   "time": "15:12",
+   "tx": "N7LUF",
+   "rx": "WA9FIO",
+   "band": 14,
+   "arc": "long",
+   "d_km": 0,
+   "truth": "dense",
+   "dev": null
+  },
+  {
+   "time": "15:12",
+   "tx": "N7LUF",
+   "rx": "WA9RYO",
+   "band": 14,
+   "arc": "long",
+   "d_km": 3.49,
+   "truth": "dense",
+   "dev": null
+  },
+  {
+   "time": "15:12",
+   "tx": "W7OTJ",
+   "rx": "K9DZT",
+   "band": 21,
+   "arc": "long",
+   "d_km": 0,
+   "truth": "dense",
+   "dev": null
+  },
+  {
+   "time": "15:14",
+   "tx": "DK9WF",
+   "rx": "F4VTQ",
+   "band": 7,
+   "arc": "long",
+   "d_km": 3.28,
+   "truth": "dense",
+   "dev": 0.37
+  },
+  {
+   "time": "15:14",
+   "tx": "DL2PK",
+   "rx": "G8LCO",
+   "band": 7,
+   "arc": "long",
+   "d_km": 0,
+   "truth": "dense",
+   "dev": null
+  },
+  {
+   "time": "15:14",
+   "tx": "G4UJS",
+   "rx": "DH2RAL",
+   "band": 7,
+   "arc": "long",
+   "d_km": 0.76,
+   "truth": "dense",
+   "dev": -0.25
+  },
+  {
+   "time": "15:14",
+   "tx": "K4HAS",
+   "rx": "K9DZT",
+   "band": 14,
+   "arc": "long",
+   "d_km": 0,
+   "truth": "dense",
+   "dev": -0.61
+  },
+  {
+   "time": "15:14",
+   "tx": "K4HAS",
+   "rx": "WA9RYO",
+   "band": 14,
+   "arc": "long",
+   "d_km": 0,
+   "truth": "dense",
+   "dev": -0.32
+  },
+  {
+   "time": "15:14",
+   "tx": "KB0VYG",
+   "rx": "N9AWU",
+   "band": 7,
+   "arc": "long",
+   "d_km": 0,
+   "truth": "dense",
+   "dev": null
+  },
+  {
+   "time": "15:14",
+   "tx": "KC2TER",
+   "rx": "VA3ROM",
+   "band": 7,
+   "arc": "long",
+   "d_km": 0,
+   "truth": "dense",
+   "dev": -0.36
+  },
+  {
+   "time": "15:14",
+   "tx": "KC3LBR",
+   "rx": "VE6JY",
+   "band": 14,
+   "arc": "long",
+   "d_km": 0,
+   "truth": "dense",
+   "dev": -0.5
+  },
+  {
+   "time": "15:14",
+   "tx": "KC9IQR",
+   "rx": "W4SSC",
+   "band": 14,
+   "arc": "long",
+   "d_km": 0,
+   "truth": "dense",
+   "dev": null
+  },
+  {
+   "time": "15:14",
+   "tx": "KI4NGA",
+   "rx": "KK6PR",
+   "band": 18,
+   "arc": "long",
+   "d_km": 0,
+   "truth": "dense",
+   "dev": -0.11
+  },
+  {
+   "time": "15:14",
+   "tx": "KN4NBI",
+   "rx": "WF8Z",
+   "band": 14,
+   "arc": "long",
+   "d_km": 0,
+   "truth": "dense",
+   "dev": null
+  },
+  {
+   "time": "15:14",
+   "tx": "NI0L",
+   "rx": "K6PZB",
+   "band": 14,
+   "arc": "long",
+   "d_km": 0,
+   "truth": "dense",
+   "dev": null
+  },
+  {
+   "time": "15:14",
+   "tx": "NI0L",
+   "rx": "WB7ABP/K",
+   "band": 14,
+   "arc": "long",
+   "d_km": 0,
+   "truth": "dense",
+   "dev": null
+  },
+  {
+   "time": "15:14",
+   "tx": "NI0L",
+   "rx": "WW6D",
+   "band": 14,
+   "arc": "long",
+   "d_km": 0,
+   "truth": "dense",
+   "dev": null
+  },
+  {
+   "time": "15:14",
+   "tx": "W0QL",
+   "rx": "AC0G",
+   "band": 14,
+   "arc": "long",
+   "d_km": 2.39,
+   "truth": "dense",
+   "dev": 0.13
+  },
+  {
+   "time": "15:14",
+   "tx": "W7SZ",
+   "rx": "KE0YBL",
+   "band": 7,
+   "arc": "long",
+   "d_km": 0,
+   "truth": "dense",
+   "dev": 0.44
+  },
+  {
+   "time": "15:14",
+   "tx": "WA4CHQ",
+   "rx": "N1XK",
+   "band": 10,
+   "arc": "long",
+   "d_km": 2.73,
+   "truth": "dense",
+   "dev": -0.87
+  },
+  {
+   "time": "15:14",
+   "tx": "WB2TEV",
+   "rx": "K1RA-4",
+   "band": 10,
+   "arc": "long",
+   "d_km": 0.4,
+   "truth": "dense",
+   "dev": -1.58
+  },
+  {
+   "time": "15:14",
+   "tx": "WB2TEV",
+   "rx": "KX4O",
+   "band": 10,
+   "arc": "long",
+   "d_km": 3.04,
+   "truth": "dense",
+   "dev": -0.6
+  },
+  {
+   "time": "15:14",
+   "tx": "WY2A",
+   "rx": "VE6JY",
+   "band": 14,
+   "arc": "long",
+   "d_km": 0,
+   "truth": "dense",
+   "dev": 1.21
+  },
+  {
+   "time": "15:16",
+   "tx": "AL7DS",
+   "rx": "HERMES-LITE",
+   "band": 21,
+   "arc": "long",
+   "d_km": 0.47,
+   "truth": "dense",
+   "dev": -1.04
+  },
+  {
+   "time": "15:16",
+   "tx": "DL0NOT",
+   "rx": "ON3URE",
+   "band": 10,
+   "arc": "long",
+   "d_km": 0,
+   "truth": "dense",
+   "dev": 0.52
+  },
+  {
+   "time": "15:16",
+   "tx": "DL6NL",
+   "rx": "ON5KQ",
+   "band": 24,
+   "arc": "long",
+   "d_km": 3.17,
+   "truth": "dense",
+   "dev": 0.75
+  },
+  {
+   "time": "15:16",
+   "tx": "EP2C",
+   "rx": "G4PCI",
+   "band": 14,
+   "arc": "long",
+   "d_km": 0,
+   "truth": "dense",
+   "dev": 0
+  },
+  {
+   "time": "15:16",
+   "tx": "G4UJS",
+   "rx": "DH2RAL",
+   "band": 10,
+   "arc": "long",
+   "d_km": 0,
+   "truth": "dense",
+   "dev": 0.75
+  },
+  {
+   "time": "15:16",
+   "tx": "K7CMI",
+   "rx": "K9DZT",
+   "band": 7,
+   "arc": "long",
+   "d_km": 0,
+   "truth": "dense",
+   "dev": 0.34
+  },
+  {
+   "time": "15:16",
+   "tx": "KD4EG",
+   "rx": "KA7OEI-1",
+   "band": 14,
+   "arc": "long",
+   "d_km": 0,
+   "truth": "dense",
+   "dev": -0.35
+  },
+  {
+   "time": "15:16",
+   "tx": "M0GUC",
+   "rx": "DH2RAL",
+   "band": 14,
+   "arc": "long",
+   "d_km": 0,
+   "truth": "dense",
+   "dev": 0.29
+  },
+  {
+   "time": "15:16",
+   "tx": "VE3SAO",
+   "rx": "WZ7I",
+   "band": 14,
+   "arc": "long",
+   "d_km": 0,
+   "truth": "dense",
+   "dev": -1.09
+  },
+  {
+   "time": "15:16",
+   "tx": "W6VYC",
+   "rx": "WD4ELG",
+   "band": 28,
+   "arc": "long",
+   "d_km": 0,
+   "truth": "dense",
+   "dev": null
+  },
+  {
+   "time": "15:16",
+   "tx": "W7GW",
+   "rx": "KL7NA",
+   "band": 14,
+   "arc": "long",
+   "d_km": 0,
+   "truth": "dense",
+   "dev": null
+  },
+  {
+   "time": "15:16",
+   "tx": "WA3DSP",
+   "rx": "KD2YGN",
+   "band": 7,
+   "arc": "long",
+   "d_km": 0.11,
+   "truth": "dense",
+   "dev": null
+  },
+  {
+   "time": "15:18",
+   "tx": "AF7XZ",
+   "rx": "WV5L",
+   "band": 18,
+   "arc": "long",
+   "d_km": 2.28,
+   "truth": "dense",
+   "dev": 0.96
+  },
+  {
+   "time": "15:18",
+   "tx": "AI4Y",
+   "rx": "KA7OEI-1",
+   "band": 28,
+   "arc": "long",
+   "d_km": 0,
+   "truth": "dense",
+   "dev": 1.27
+  },
+  {
+   "time": "15:18",
+   "tx": "AJ4FW",
+   "rx": "KA7OEI-1",
+   "band": 28,
+   "arc": "long",
+   "d_km": 0,
+   "truth": "dense",
+   "dev": 1.04
+  },
+  {
+   "time": "15:18",
+   "tx": "DJ2TS",
+   "rx": "G7ELK",
+   "band": 10,
+   "arc": "long",
+   "d_km": 1.79,
+   "truth": "dense",
+   "dev": -0.48
+  },
+  {
+   "time": "15:18",
+   "tx": "KR6RG",
+   "rx": "W5TSU",
+   "band": 21,
+   "arc": "long",
+   "d_km": 0,
+   "truth": "dense",
+   "dev": 0.68
+  },
+  {
+   "time": "15:18",
+   "tx": "N7LUF",
+   "rx": "KX4O",
+   "band": 24,
+   "arc": "long",
+   "d_km": 3.61,
+   "truth": "dense",
+   "dev": null
+  },
+  {
+   "time": "15:18",
+   "tx": "PT2FHC",
+   "rx": "KM3T",
+   "band": 18,
+   "arc": "long",
+   "d_km": 1.11,
+   "truth": "dense",
+   "dev": null
+  },
+  {
+   "time": "15:18",
+   "tx": "VK6XT",
+   "rx": "VK4TDI",
+   "band": 7,
+   "arc": "long",
+   "d_km": 0,
+   "truth": "dense",
+   "dev": null
+  },
+  {
+   "time": "15:18",
+   "tx": "W3DIY",
+   "rx": "N4TVC",
+   "band": 7,
+   "arc": "long",
+   "d_km": 0.01,
+   "truth": "dense",
+   "dev": -0.3
+  },
+  {
+   "time": "15:18",
+   "tx": "WA3DNM",
+   "rx": "VE6JY",
+   "band": 28,
+   "arc": "long",
+   "d_km": 0,
+   "truth": "dense",
+   "dev": null
+  },
+  {
+   "time": "15:18",
+   "tx": "WB2TNC",
+   "rx": "WA3TTS",
+   "band": 10,
+   "arc": "long",
+   "d_km": 0,
+   "truth": "dense",
+   "dev": -1.17
+  },
+  {
+   "time": "15:18",
+   "tx": "WD0E",
+   "rx": "KP4MD",
+   "band": 14,
+   "arc": "long",
+   "d_km": 0,
+   "truth": "dense",
+   "dev": null
+  },
+  {
+   "time": "15:18",
+   "tx": "WU4R",
+   "rx": "WA2N",
+   "band": 10,
+   "arc": "long",
+   "d_km": 0,
+   "truth": "dense",
+   "dev": -1.52
+  },
+  {
+   "time": "15:20",
+   "tx": "AC3V",
+   "rx": "VE5CAF",
+   "band": 14,
+   "arc": "long",
+   "d_km": 3.31,
+   "truth": "dense",
+   "dev": null
+  },
+  {
+   "time": "15:20",
+   "tx": "AC7IJ",
+   "rx": "K9REO",
+   "band": 14,
+   "arc": "long",
+   "d_km": 0,
+   "truth": "dense",
+   "dev": null
+  },
+  {
+   "time": "15:20",
+   "tx": "DL6NL",
+   "rx": "ON5KQ",
+   "band": 18,
+   "arc": "long",
+   "d_km": 2.93,
+   "truth": "dense",
+   "dev": 0.98
+  },
+  {
+   "time": "15:20",
+   "tx": "DL6NL",
+   "rx": "ON5KQ",
+   "band": 24,
+   "arc": "long",
+   "d_km": 2.93,
+   "truth": "dense",
+   "dev": -1.27
+  },
+  {
+   "time": "15:20",
+   "tx": "DL6NL",
+   "rx": "ON5KQ",
+   "band": 28,
+   "arc": "long",
+   "d_km": 2.93,
+   "truth": "dense",
+   "dev": 0.12
+  },
+  {
+   "time": "15:20",
+   "tx": "G3OJI",
+   "rx": "DH2RAL",
+   "band": 10,
+   "arc": "long",
+   "d_km": 0,
+   "truth": "dense",
+   "dev": -0.59
+  },
+  {
+   "time": "15:20",
+   "tx": "G4USI/W",
+   "rx": "DL4RU",
+   "band": 7,
+   "arc": "long",
+   "d_km": 3.17,
+   "truth": "dense",
+   "dev": -1.15
+  },
+  {
+   "time": "15:20",
+   "tx": "K7CMI",
+   "rx": "KX4O",
+   "band": 14,
+   "arc": "long",
+   "d_km": 0,
+   "truth": "dense",
+   "dev": -0.73
+  },
+  {
+   "time": "15:20",
+   "tx": "K7CMI",
+   "rx": "WA9FIO",
+   "band": 14,
+   "arc": "long",
+   "d_km": 0,
+   "truth": "dense",
+   "dev": -0.82
+  },
+  {
+   "time": "15:20",
+   "tx": "KA8JMW",
+   "rx": "W5TSU",
+   "band": 7,
+   "arc": "long",
+   "d_km": 3.31,
+   "truth": "dense",
+   "dev": -0.94
+  },
+  {
+   "time": "15:20",
+   "tx": "KD9TVU",
+   "rx": "KK6PR",
+   "band": 14,
+   "arc": "long",
+   "d_km": 0,
+   "truth": "dense",
+   "dev": 0.27
+  },
+  {
+   "time": "15:20",
+   "tx": "KO4GBW",
+   "rx": "KFS",
+   "band": 14,
+   "arc": "long",
+   "d_km": 0,
+   "truth": "dense",
+   "dev": 0.33
+  },
+  {
+   "time": "15:20",
+   "tx": "KO4GBW",
+   "rx": "W6EXT",
+   "band": 14,
+   "arc": "long",
+   "d_km": 1.57,
+   "truth": "dense",
+   "dev": null
+  },
+  {
+   "time": "15:20",
+   "tx": "N1PCE",
+   "rx": "N1JDH",
+   "band": 10,
+   "arc": "long",
+   "d_km": 0,
+   "truth": "dense",
+   "dev": 0.73
+  },
+  {
+   "time": "15:20",
+   "tx": "W0BX",
+   "rx": "KF4EAG",
+   "band": 14,
+   "arc": "long",
+   "d_km": 3.42,
+   "truth": "dense",
+   "dev": null
+  },
+  {
+   "time": "15:20",
+   "tx": "W0BX",
+   "rx": "W6EXT",
+   "band": 14,
+   "arc": "long",
+   "d_km": 0.14,
+   "truth": "dense",
+   "dev": null
+  },
+  {
+   "time": "15:20",
+   "tx": "W3DIY",
+   "rx": "N4TVC",
+   "band": 7,
+   "arc": "long",
+   "d_km": 1.96,
+   "truth": "dense",
+   "dev": 1.68
+  },
+  {
+   "time": "15:20",
+   "tx": "W8JHW",
+   "rx": "W3ENR",
+   "band": 7,
+   "arc": "long",
+   "d_km": 0,
+   "truth": "dense",
+   "dev": -0.22
+  },
+  {
+   "time": "15:20",
+   "tx": "W8JHW",
+   "rx": "WS3W",
+   "band": 7,
+   "arc": "long",
+   "d_km": 0,
+   "truth": "dense",
+   "dev": -0.37
+  },
+  {
+   "time": "15:20",
+   "tx": "WB7OND",
+   "rx": "AI4FU",
+   "band": 7,
+   "arc": "long",
+   "d_km": 0,
+   "truth": "dense",
+   "dev": null
+  },
+  {
+   "time": "15:20",
+   "tx": "WB7OND",
+   "rx": "WA2N",
+   "band": 7,
+   "arc": "long",
+   "d_km": 1.63,
+   "truth": "dense",
+   "dev": null
+  },
+  {
+   "time": "15:22",
+   "tx": "AF7XZ",
+   "rx": "KX4AZ/T",
+   "band": 14,
+   "arc": "long",
+   "d_km": 0,
+   "truth": "dense",
+   "dev": -0.04
+  },
+  {
+   "time": "15:22",
+   "tx": "DL2ALE",
+   "rx": "G4HZX",
+   "band": 7,
+   "arc": "long",
+   "d_km": 1.43,
+   "truth": "dense",
+   "dev": 0.06
+  },
+  {
+   "time": "15:22",
+   "tx": "G3OJI",
+   "rx": "DH2RAL",
+   "band": 10,
+   "arc": "long",
+   "d_km": 3,
+   "truth": "dense",
+   "dev": -0.59
+  },
+  {
+   "time": "15:22",
+   "tx": "G4USI/W",
+   "rx": "DL4RU",
+   "band": 10,
+   "arc": "long",
+   "d_km": 0,
+   "truth": "dense",
+   "dev": -0.46
+  },
+  {
+   "time": "15:22",
+   "tx": "K0CFW",
+   "rx": "K1RA-4",
+   "band": 14,
+   "arc": "long",
+   "d_km": 0,
+   "truth": "dense",
+   "dev": -1.62
+  },
+  {
+   "time": "15:22",
+   "tx": "K0CFW",
+   "rx": "K1RA-PI",
+   "band": 14,
+   "arc": "long",
+   "d_km": 0,
+   "truth": "dense",
+   "dev": -1.09
+  },
+  {
+   "time": "15:22",
+   "tx": "K0CFW",
+   "rx": "KX4O",
+   "band": 14,
+   "arc": "long",
+   "d_km": 0,
+   "truth": "dense",
+   "dev": -0.17
+  },
+  {
+   "time": "15:22",
+   "tx": "K9DZT",
+   "rx": "K1HTV-4",
+   "band": 14,
+   "arc": "long",
+   "d_km": 0,
+   "truth": "dense",
+   "dev": null
+  },
+  {
+   "time": "15:22",
+   "tx": "K9DZT",
+   "rx": "KJ6EI/VE7",
+   "band": 14,
+   "arc": "long",
+   "d_km": 0,
+   "truth": "dense",
+   "dev": null
+  },
+  {
+   "time": "15:22",
+   "tx": "K9DZT",
+   "rx": "KX4O",
+   "band": 14,
+   "arc": "long",
+   "d_km": 0.94,
+   "truth": "dense",
+   "dev": null
+  },
+  {
+   "time": "15:22",
+   "tx": "KA9QQX",
+   "rx": "K1RA-4",
+   "band": 14,
+   "arc": "long",
+   "d_km": 0,
+   "truth": "dense",
+   "dev": 0
+  },
+  {
+   "time": "15:22",
+   "tx": "KA9QQX",
+   "rx": "K1RA-PI",
+   "band": 14,
+   "arc": "long",
+   "d_km": 0,
+   "truth": "dense",
+   "dev": -0.23
+  },
+  {
+   "time": "15:22",
+   "tx": "KA9QQX",
+   "rx": "KX4O",
+   "band": 14,
+   "arc": "long",
+   "d_km": 0,
+   "truth": "dense",
+   "dev": 0.68
+  },
+  {
+   "time": "15:22",
+   "tx": "KA9QQX",
+   "rx": "VA7SL",
+   "band": 14,
+   "arc": "long",
+   "d_km": 0,
+   "truth": "dense",
+   "dev": 1.7
+  },
+  {
+   "time": "15:22",
+   "tx": "KA9QQX",
+   "rx": "VE7SLZ",
+   "band": 14,
+   "arc": "long",
+   "d_km": 0,
+   "truth": "dense",
+   "dev": null
+  },
+  {
+   "time": "15:22",
+   "tx": "KC9IQR",
+   "rx": "K1RA-4",
+   "band": 10,
+   "arc": "long",
+   "d_km": 0,
+   "truth": "dense",
+   "dev": 2.62
+  },
+  {
+   "time": "15:22",
+   "tx": "KC9IQR",
+   "rx": "K1RA-PI",
+   "band": 10,
+   "arc": "long",
+   "d_km": 0,
+   "truth": "dense",
+   "dev": 2.38
+  },
+  {
+   "time": "15:22",
+   "tx": "KC9IQR",
+   "rx": "KX4O",
+   "band": 10,
+   "arc": "long",
+   "d_km": 0,
+   "truth": "dense",
+   "dev": 1.93
+  },
+  {
+   "time": "15:22",
+   "tx": "KE8KOR",
+   "rx": "KD9KHZ",
+   "band": 14,
+   "arc": "long",
+   "d_km": 0,
+   "truth": "dense",
+   "dev": null
+  },
+  {
+   "time": "15:22",
+   "tx": "KE8KOR",
+   "rx": "WA9RYO",
+   "band": 14,
+   "arc": "long",
+   "d_km": 0.56,
+   "truth": "dense",
+   "dev": null
+  },
+  {
+   "time": "15:22",
+   "tx": "KR4VJ",
+   "rx": "KFS",
+   "band": 7,
+   "arc": "long",
+   "d_km": 0,
+   "truth": "dense",
+   "dev": -1.05
+  },
+  {
+   "time": "15:22",
+   "tx": "KS4ML",
+   "rx": "KD9KHZ",
+   "band": 14,
+   "arc": "long",
+   "d_km": 0,
+   "truth": "dense",
+   "dev": null
+  },
+  {
+   "time": "15:22",
+   "tx": "KS4ML",
+   "rx": "WA9RYO",
+   "band": 14,
+   "arc": "long",
+   "d_km": 0,
+   "truth": "dense",
+   "dev": null
+  },
+  {
+   "time": "15:22",
+   "tx": "PB2GT",
+   "rx": "2E0DSS",
+   "band": 7,
+   "arc": "long",
+   "d_km": 0.07,
+   "truth": "dense",
+   "dev": null
+  },
+  {
+   "time": "15:22",
+   "tx": "VA7AEL",
+   "rx": "K1RA-4",
+   "band": 14,
+   "arc": "long",
+   "d_km": 0,
+   "truth": "dense",
+   "dev": 1.33
+  },
+  {
+   "time": "15:22",
+   "tx": "VA7AEL",
+   "rx": "K1RA-PI",
+   "band": 14,
+   "arc": "long",
+   "d_km": 0,
+   "truth": "dense",
+   "dev": -0.48
+  },
+  {
+   "time": "15:22",
+   "tx": "W5ETJ",
+   "rx": "W4HOD",
+   "band": 14,
+   "arc": "long",
+   "d_km": 0,
+   "truth": "dense",
+   "dev": -0.07
+  },
+  {
+   "time": "15:24",
+   "tx": "GW4JJW",
+   "rx": "G4HZX",
+   "band": 7,
+   "arc": "long",
+   "d_km": 1.34,
+   "truth": "dense",
+   "dev": -0.62
+  },
+  {
+   "time": "15:24",
+   "tx": "K7CMI",
+   "rx": "W7WKR/K",
+   "band": 7,
+   "arc": "long",
+   "d_km": 0,
+   "truth": "dense",
+   "dev": -0.59
+  },
+  {
+   "time": "15:24",
+   "tx": "K9DZT",
+   "rx": "KE8KOR",
+   "band": 14,
+   "arc": "long",
+   "d_km": 0,
+   "truth": "dense",
+   "dev": null
+  },
+  {
+   "time": "15:24",
+   "tx": "K9DZT",
+   "rx": "VA7SL",
+   "band": 14,
+   "arc": "long",
+   "d_km": 0,
+   "truth": "dense",
+   "dev": null
+  },
+  {
+   "time": "15:24",
+   "tx": "KB8EZX",
+   "rx": "WA3TTS",
+   "band": 14,
+   "arc": "long",
+   "d_km": 0,
+   "truth": "dense",
+   "dev": -0.3
+  },
+  {
+   "time": "15:24",
+   "tx": "KC9IQR",
+   "rx": "K1HTV-4",
+   "band": 14,
+   "arc": "long",
+   "d_km": 0,
+   "truth": "dense",
+   "dev": -0.95
+  },
+  {
+   "time": "15:24",
+   "tx": "KC9IQR",
+   "rx": "KX4O",
+   "band": 14,
+   "arc": "long",
+   "d_km": 3.05,
+   "truth": "dense",
+   "dev": -0.21
+  },
+  {
+   "time": "15:24",
+   "tx": "KC9IQR",
+   "rx": "VE7NZ",
+   "band": 14,
+   "arc": "long",
+   "d_km": 0,
+   "truth": "dense",
+   "dev": 1.49
+  },
+  {
+   "time": "15:24",
+   "tx": "KK7HPQ",
+   "rx": "K9IMM",
+   "band": 14,
+   "arc": "long",
+   "d_km": 0,
+   "truth": "dense",
+   "dev": null
+  },
+  {
+   "time": "15:24",
+   "tx": "N5UTV",
+   "rx": "KB6C/6",
+   "band": 21,
+   "arc": "long",
+   "d_km": 0,
+   "truth": "dense",
+   "dev": 0.16
+  },
+  {
+   "time": "15:24",
+   "tx": "NJ6E",
+   "rx": "K5MO-1",
+   "band": 21,
+   "arc": "long",
+   "d_km": 3.22,
+   "truth": "dense",
+   "dev": -0.95
+  },
+  {
+   "time": "15:24",
+   "tx": "ON4WS",
+   "rx": "DB1NN",
+   "band": 10,
+   "arc": "long",
+   "d_km": 0,
+   "truth": "dense",
+   "dev": -0.88
+  },
+  {
+   "time": "15:24",
+   "tx": "W7GW",
+   "rx": "AA7NM",
+   "band": 21,
+   "arc": "long",
+   "d_km": 0,
+   "truth": "dense",
+   "dev": null
+  },
+  {
+   "time": "15:24",
+   "tx": "WA3DNM",
+   "rx": "VA3ROM",
+   "band": 14,
+   "arc": "long",
+   "d_km": 0,
+   "truth": "dense",
+   "dev": 0.11
+  },
+  {
+   "time": "15:24",
+   "tx": "WA8RC",
+   "rx": "K1RA-PI",
+   "band": 7,
+   "arc": "long",
+   "d_km": 1.49,
+   "truth": "dense",
+   "dev": -0.69
+  },
+  {
+   "time": "15:24",
+   "tx": "WL7AM",
+   "rx": "N2RWQ",
+   "band": 10,
+   "arc": "long",
+   "d_km": 0,
+   "truth": "dense",
+   "dev": 0.92
+  },
+  {
+   "time": "15:24",
+   "tx": "WL7AM",
+   "rx": "W3ENR",
+   "band": 10,
+   "arc": "long",
+   "d_km": 0,
+   "truth": "dense",
+   "dev": 0.83
+  },
+  {
+   "time": "15:24",
+   "tx": "WY2A",
+   "rx": "VA3ROM",
+   "band": 14,
+   "arc": "long",
+   "d_km": 2.22,
+   "truth": "dense",
+   "dev": 0.28
+  },
+  {
+   "time": "15:26",
+   "tx": "AC3V/3",
+   "rx": "KD2YGN",
+   "band": 7,
+   "arc": "long",
+   "d_km": 0,
+   "truth": "dense",
+   "dev": null
+  },
+  {
+   "time": "15:26",
+   "tx": "DG5CW",
+   "rx": "DL4ZBE",
+   "band": 7,
+   "arc": "long",
+   "d_km": 2.34,
+   "truth": "dense",
+   "dev": -0.73
+  },
+  {
+   "time": "15:26",
+   "tx": "DG8GAD",
+   "rx": "F4VTQ",
+   "band": 10,
+   "arc": "long",
+   "d_km": 0,
+   "truth": "dense",
+   "dev": -0.03
+  },
+  {
+   "time": "15:26",
+   "tx": "G7UJY",
+   "rx": "PD0OHW",
+   "band": 3,
+   "arc": "long",
+   "d_km": 0,
+   "truth": "dense",
+   "dev": 0.04
+  },
+  {
+   "time": "15:26",
+   "tx": "K7CMI",
+   "rx": "KB7DNG",
+   "band": 10,
+   "arc": "long",
+   "d_km": 1.57,
+   "truth": "dense",
+   "dev": 1.87
+  },
+  {
+   "time": "15:26",
+   "tx": "K9DZT",
+   "rx": "VE7NZ",
+   "band": 14,
+   "arc": "long",
+   "d_km": 0,
+   "truth": "dense",
+   "dev": null
+  },
+  {
+   "time": "15:26",
+   "tx": "KC2RST",
+   "rx": "KD2CLR",
+   "band": 7,
+   "arc": "long",
+   "d_km": 0,
+   "truth": "dense",
+   "dev": null
+  },
+  {
+   "time": "15:26",
+   "tx": "KD2VMS",
+   "rx": "KD2OM",
+   "band": 7,
+   "arc": "long",
+   "d_km": 2.36,
+   "truth": "dense",
+   "dev": -0.94
+  },
+  {
+   "time": "15:26",
+   "tx": "KF4HCW",
+   "rx": "N8CVW",
+   "band": 7,
+   "arc": "long",
+   "d_km": 0,
+   "truth": "dense",
+   "dev": null
+  },
+  {
+   "time": "15:26",
+   "tx": "KF4HCW",
+   "rx": "N8OBJ",
+   "band": 7,
+   "arc": "long",
+   "d_km": 0,
+   "truth": "dense",
+   "dev": null
+  },
+  {
+   "time": "15:26",
+   "tx": "KF4HCW",
+   "rx": "WA3TTS",
+   "band": 7,
+   "arc": "long",
+   "d_km": 1.86,
+   "truth": "dense",
+   "dev": null
+  },
+  {
+   "time": "15:26",
+   "tx": "KN4NBI",
+   "rx": "WD9EPF",
+   "band": 14,
+   "arc": "long",
+   "d_km": 0,
+   "truth": "dense",
+   "dev": 0.07
+  },
+  {
+   "time": "15:26",
+   "tx": "KR6RG",
+   "rx": "KF5GCF",
+   "band": 14,
+   "arc": "long",
+   "d_km": 0,
+   "truth": "dense",
+   "dev": -0.9
+  },
+  {
+   "time": "15:26",
+   "tx": "KR6RG",
+   "rx": "N4WGY",
+   "band": 14,
+   "arc": "long",
+   "d_km": 0,
+   "truth": "dense",
+   "dev": -1.57
+  },
+  {
+   "time": "15:26",
+   "tx": "N8VZ",
+   "rx": "KL7NA",
+   "band": 14,
+   "arc": "long",
+   "d_km": 0.49,
+   "truth": "dense",
+   "dev": 0.7
+  },
+  {
+   "time": "15:26",
+   "tx": "N9NIC",
+   "rx": "KX4AZ/T",
+   "band": 7,
+   "arc": "long",
+   "d_km": 0,
+   "truth": "dense",
+   "dev": 0.12
+  },
+  {
+   "time": "15:26",
+   "tx": "N9NIC",
+   "rx": "WS3W",
+   "band": 7,
+   "arc": "long",
+   "d_km": 0,
+   "truth": "dense",
+   "dev": null
+  },
+  {
+   "time": "15:26",
+   "tx": "NI5F",
+   "rx": "AD5OS",
+   "band": 7,
+   "arc": "long",
+   "d_km": 0,
+   "truth": "dense",
+   "dev": -0.2
+  },
+  {
+   "time": "15:26",
+   "tx": "ON5QRP",
+   "rx": "HA7MAC",
+   "band": 7,
+   "arc": "long",
+   "d_km": 2.12,
+   "truth": "dense",
+   "dev": null
+  },
+  {
+   "time": "15:26",
+   "tx": "VK6XT",
+   "rx": "VK2GPU",
+   "band": 7,
+   "arc": "long",
+   "d_km": 1.1,
+   "truth": "dense",
+   "dev": -1.47
+  },
+  {
+   "time": "15:26",
+   "tx": "W2RA/2",
+   "rx": "WB6YAZ",
+   "band": 7,
+   "arc": "long",
+   "d_km": 0,
+   "truth": "dense",
+   "dev": -1.65
+  },
+  {
+   "time": "15:26",
+   "tx": "W8AC",
+   "rx": "WA3NAN",
+   "band": 7,
+   "arc": "long",
+   "d_km": 0.59,
+   "truth": "dense",
+   "dev": 0.05
+  },
+  {
+   "time": "15:26",
+   "tx": "WA6RSV",
+   "rx": "AI6VN/KH6",
+   "band": 7,
+   "arc": "long",
+   "d_km": 0,
+   "truth": "dense",
+   "dev": null
+  },
+  {
+   "time": "15:26",
+   "tx": "WA8RC",
+   "rx": "K1RA-4",
+   "band": 10,
+   "arc": "long",
+   "d_km": 0.57,
+   "truth": "dense",
+   "dev": 0.28
+  },
+  {
+   "time": "15:26",
+   "tx": "WA8RC",
+   "rx": "K1RA-PI",
+   "band": 10,
+   "arc": "long",
+   "d_km": 0.57,
+   "truth": "dense",
+   "dev": 0.19
+  },
+  {
+   "time": "15:26",
+   "tx": "WA8RC",
+   "rx": "KX4O",
+   "band": 10,
+   "arc": "long",
+   "d_km": 0,
+   "truth": "dense",
+   "dev": -0.03
+  },
+  {
+   "time": "15:26",
+   "tx": "WB2TNC",
+   "rx": "W8AC",
+   "band": 10,
+   "arc": "long",
+   "d_km": 0,
+   "truth": "dense",
+   "dev": 0.34
+  },
+  {
+   "time": "15:28",
+   "tx": "G3WUN",
+   "rx": "PH4RTM",
+   "band": 7,
+   "arc": "long",
+   "d_km": 2.42,
+   "truth": "dense",
+   "dev": -2.17
+  },
+  {
+   "time": "15:28",
+   "tx": "G7WBY",
+   "rx": "OK1HRA",
+   "band": 14,
+   "arc": "long",
+   "d_km": 0,
+   "truth": "dense",
+   "dev": -0.76
+  },
+  {
+   "time": "15:28",
+   "tx": "K0ANS",
+   "rx": "AC0G",
+   "band": 10,
+   "arc": "long",
+   "d_km": 0,
+   "truth": "dense",
+   "dev": -0.13
+  },
+  {
+   "time": "15:28",
+   "tx": "K0KQ",
+   "rx": "K5MO-1",
+   "band": 21,
+   "arc": "long",
+   "d_km": 0,
+   "truth": "dense",
+   "dev": -0.02
+  },
+  {
+   "time": "15:28",
+   "tx": "K7CMI",
+   "rx": "K9IMM",
+   "band": 14,
+   "arc": "long",
+   "d_km": 0,
+   "truth": "dense",
+   "dev": -0.03
+  },
+  {
+   "time": "15:28",
+   "tx": "N0UDM",
+   "rx": "AG6NS",
+   "band": 10,
+   "arc": "long",
+   "d_km": 0,
+   "truth": "dense",
+   "dev": null
+  },
+  {
+   "time": "15:28",
+   "tx": "N7GRC",
+   "rx": "N4WGY",
+   "band": 14,
+   "arc": "long",
+   "d_km": 0,
+   "truth": "dense",
+   "dev": null
+  },
+  {
+   "time": "15:28",
+   "tx": "N8FGV",
+   "rx": "KX4AZ/T",
+   "band": 14,
+   "arc": "long",
+   "d_km": 3.16,
+   "truth": "dense",
+   "dev": -0.54
+  },
+  {
+   "time": "15:28",
+   "tx": "N8FGV",
+   "rx": "KX4AZ/T1",
+   "band": 14,
+   "arc": "long",
+   "d_km": 3.16,
+   "truth": "dense",
+   "dev": null
+  },
+  {
+   "time": "15:28",
+   "tx": "ON5QRP",
+   "rx": "HA7MAC",
+   "band": 7,
+   "arc": "long",
+   "d_km": 0,
+   "truth": "dense",
+   "dev": null
+  },
+  {
+   "time": "15:28",
+   "tx": "VA3SOE",
+   "rx": "WC2L",
+   "band": 7,
+   "arc": "long",
+   "d_km": 0,
+   "truth": "dense",
+   "dev": -0.45
+  },
+  {
+   "time": "15:28",
+   "tx": "VE7XH",
+   "rx": "WA9FIO",
+   "band": 14,
+   "arc": "long",
+   "d_km": 0,
+   "truth": "dense",
+   "dev": null
+  },
+  {
+   "time": "15:28",
+   "tx": "W0QL",
+   "rx": "K5MO-1",
+   "band": 21,
+   "arc": "long",
+   "d_km": 0,
+   "truth": "dense",
+   "dev": 0.54
+  },
+  {
+   "time": "15:28",
+   "tx": "W0VI",
+   "rx": "KX4O",
+   "band": 10,
+   "arc": "long",
+   "d_km": 0,
+   "truth": "dense",
+   "dev": 0.01
+  },
+  {
+   "time": "15:28",
+   "tx": "WA6ATI",
+   "rx": "W5TSU",
+   "band": 21,
+   "arc": "long",
+   "d_km": 0,
+   "truth": "dense",
+   "dev": null
+  },
+  {
+   "time": "15:28",
+   "tx": "WA8RC",
+   "rx": "K1HTV-4",
+   "band": 14,
+   "arc": "long",
+   "d_km": 0,
+   "truth": "dense",
+   "dev": null
+  },
+  {
+   "time": "15:28",
+   "tx": "WL7AM",
+   "rx": "K3AV",
+   "band": 10,
+   "arc": "long",
+   "d_km": 0,
+   "truth": "dense",
+   "dev": -0.27
+  },
+  {
+   "time": "15:30",
+   "tx": "AJ4FW",
+   "rx": "KC9BSD",
+   "band": 14,
+   "arc": "long",
+   "d_km": 0,
+   "truth": "dense",
+   "dev": null
+  },
+  {
+   "time": "15:30",
+   "tx": "AJ4FW",
+   "rx": "KK6PR",
+   "band": 14,
+   "arc": "long",
+   "d_km": 0,
+   "truth": "dense",
+   "dev": 1.2
+  },
+  {
+   "time": "15:30",
+   "tx": "AL7DS",
+   "rx": "WA6OUR-K",
+   "band": 21,
+   "arc": "long",
+   "d_km": 0,
+   "truth": "dense",
+   "dev": -1.54
+  },
+  {
+   "time": "15:30",
+   "tx": "AL7DS",
+   "rx": "WF7U",
+   "band": 21,
+   "arc": "long",
+   "d_km": 0,
+   "truth": "dense",
+   "dev": 0.81
+  },
+  {
+   "time": "15:30",
+   "tx": "DK9MS",
+   "rx": "G0WZM/A",
+   "band": 7,
+   "arc": "long",
+   "d_km": 0.03,
+   "truth": "dense",
+   "dev": 1
+  },
+  {
+   "time": "15:30",
+   "tx": "DK9MS",
+   "rx": "MW0CWF",
+   "band": 7,
+   "arc": "long",
+   "d_km": 0.5,
+   "truth": "dense",
+   "dev": -0.75
+  },
+  {
+   "time": "15:30",
+   "tx": "KA6SNB",
+   "rx": "KV4TT",
+   "band": 21,
+   "arc": "long",
+   "d_km": 0,
+   "truth": "dense",
+   "dev": 1.26
+  },
+  {
+   "time": "15:30",
+   "tx": "KF5GCF",
+   "rx": "K7GXB",
+   "band": 14,
+   "arc": "long",
+   "d_km": 0,
+   "truth": "dense",
+   "dev": null
+  },
+  {
+   "time": "15:30",
+   "tx": "KG4LHC",
+   "rx": "KPH",
+   "band": 14,
+   "arc": "long",
+   "d_km": 0,
+   "truth": "dense",
+   "dev": 0.47
+  },
+  {
+   "time": "15:30",
+   "tx": "KI7DX",
+   "rx": "KV0S",
+   "band": 18,
+   "arc": "long",
+   "d_km": 0,
+   "truth": "dense",
+   "dev": null
+  },
+  {
+   "time": "15:30",
+   "tx": "KJ4IHN",
+   "rx": "KF5QDQ",
+   "band": 14,
+   "arc": "long",
+   "d_km": 1,
+   "truth": "dense",
+   "dev": -0.18
+  },
+  {
+   "time": "15:30",
+   "tx": "KJ4IHN",
+   "rx": "KG5ZDA",
+   "band": 14,
+   "arc": "long",
+   "d_km": 1,
+   "truth": "dense",
+   "dev": 0.13
+  },
+  {
+   "time": "15:30",
+   "tx": "KJ4IHN",
+   "rx": "WW5JS",
+   "band": 14,
+   "arc": "long",
+   "d_km": 0,
+   "truth": "dense",
+   "dev": null
+  },
+  {
+   "time": "15:30",
+   "tx": "KK4NDU",
+   "rx": "KE5HPY",
+   "band": 10,
+   "arc": "long",
+   "d_km": 0,
+   "truth": "dense",
+   "dev": -0.73
+  },
+  {
+   "time": "15:30",
+   "tx": "M0OLS",
+   "rx": "UNLIS",
+   "band": 10,
+   "arc": "long",
+   "d_km": 3.21,
+   "truth": "dense",
+   "dev": -1.1
+  },
+  {
+   "time": "15:30",
+   "tx": "N4JJS",
+   "rx": "AC0G",
+   "band": 14,
+   "arc": "long",
+   "d_km": 0,
+   "truth": "dense",
+   "dev": -1.75
+  },
+  {
+   "time": "15:30",
+   "tx": "N7GRC",
+   "rx": "AI6VN/KH6",
+   "band": 18,
+   "arc": "long",
+   "d_km": 0,
+   "truth": "dense",
+   "dev": -2.14
+  },
+  {
+   "time": "15:30",
+   "tx": "N7XGR",
+   "rx": "KX4O",
+   "band": 10,
+   "arc": "long",
+   "d_km": 0,
+   "truth": "dense",
+   "dev": 0.1
+  },
+  {
+   "time": "15:30",
+   "tx": "N9NIC",
+   "rx": "WA3NAN",
+   "band": 14,
+   "arc": "long",
+   "d_km": 0.29,
+   "truth": "dense",
+   "dev": -0.11
+  },
+  {
+   "time": "15:30",
+   "tx": "OE3CGG",
+   "rx": "LX1DQ",
+   "band": 14,
+   "arc": "long",
+   "d_km": 1.61,
+   "truth": "dense",
+   "dev": 0.52
+  },
+  {
+   "time": "15:30",
+   "tx": "W6EXT",
+   "rx": "KV4XY",
+   "band": 14,
+   "arc": "long",
+   "d_km": 0,
+   "truth": "dense",
+   "dev": null
+  },
+  {
+   "time": "15:30",
+   "tx": "W8MHV",
+   "rx": "KI7E",
+   "band": 14,
+   "arc": "long",
+   "d_km": 0,
+   "truth": "dense",
+   "dev": null
+  },
+  {
+   "time": "15:30",
+   "tx": "W9VW",
+   "rx": "W7OWO/2",
+   "band": 14,
+   "arc": "long",
+   "d_km": 0,
+   "truth": "dense",
+   "dev": 0.57
+  },
+  {
+   "time": "15:30",
+   "tx": "WA9FIO",
+   "rx": "VE7NZ",
+   "band": 14,
+   "arc": "long",
+   "d_km": 0,
+   "truth": "dense",
+   "dev": null
+  },
+  {
+   "time": "15:30",
+   "tx": "WB2TNC",
+   "rx": "KX4AZ/T",
+   "band": 10,
+   "arc": "long",
+   "d_km": 0,
+   "truth": "dense",
+   "dev": -0.61
+  },
+  {
+   "time": "15:30",
+   "tx": "WR4I",
+   "rx": "K9DZT/R",
+   "band": 14,
+   "arc": "long",
+   "d_km": 0,
+   "truth": "dense",
+   "dev": null
+  },
+  {
+   "time": "15:30",
+   "tx": "WR4I",
+   "rx": "K9IMM",
+   "band": 14,
+   "arc": "long",
+   "d_km": 0,
+   "truth": "dense",
+   "dev": null
+  },
+  {
+   "time": "15:32",
+   "tx": "AC0JX",
+   "rx": "WS3W",
+   "band": 14,
+   "arc": "long",
+   "d_km": 0,
+   "truth": "dense",
+   "dev": -0.55
+  },
+  {
+   "time": "15:32",
+   "tx": "AI4Y",
+   "rx": "W7PUA",
+   "band": 28,
+   "arc": "long",
+   "d_km": 0,
+   "truth": "dense",
+   "dev": null
+  },
+  {
+   "time": "15:32",
+   "tx": "G1DXN",
+   "rx": "DF3HM/2",
+   "band": 14,
+   "arc": "long",
+   "d_km": 3.12,
+   "truth": "dense",
+   "dev": null
+  },
+  {
+   "time": "15:32",
+   "tx": "KJ4IHN",
+   "rx": "N0RQ",
+   "band": 14,
+   "arc": "long",
+   "d_km": 0,
+   "truth": "dense",
+   "dev": -0.36
+  },
+  {
+   "time": "15:32",
+   "tx": "KV4XY",
+   "rx": "KF6ZEO",
+   "band": 28,
+   "arc": "long",
+   "d_km": 0,
+   "truth": "dense",
+   "dev": null
+  },
+  {
+   "time": "15:32",
+   "tx": "N0UDM",
+   "rx": "AE6RQ",
+   "band": 14,
+   "arc": "long",
+   "d_km": 0,
+   "truth": "dense",
+   "dev": -0.16
+  },
+  {
+   "time": "15:32",
+   "tx": "N0UDM",
+   "rx": "KFS",
+   "band": 14,
+   "arc": "long",
+   "d_km": 3.38,
+   "truth": "dense",
+   "dev": 0.73
+  },
+  {
+   "time": "15:32",
+   "tx": "N0UDM",
+   "rx": "W6EXT",
+   "band": 14,
+   "arc": "long",
+   "d_km": 0,
+   "truth": "dense",
+   "dev": null
+  },
+  {
+   "time": "15:32",
+   "tx": "N4JJS",
+   "rx": "KA7OEI-1",
+   "band": 18,
+   "arc": "long",
+   "d_km": 0,
+   "truth": "dense",
+   "dev": 0.56
+  },
+  {
+   "time": "15:32",
+   "tx": "N4NVG",
+   "rx": "KF5GCF",
+   "band": 14,
+   "arc": "long",
+   "d_km": 0,
+   "truth": "dense",
+   "dev": -1.39
+  },
+  {
+   "time": "15:32",
+   "tx": "N5CEC",
+   "rx": "KK6PR",
+   "band": 14,
+   "arc": "long",
+   "d_km": 0.19,
+   "truth": "dense",
+   "dev": -0.28
+  },
+  {
+   "time": "15:32",
+   "tx": "OE3CGG",
+   "rx": "LX1DQ",
+   "band": 14,
+   "arc": "long",
+   "d_km": 0,
+   "truth": "dense",
+   "dev": 0.78
+  },
+  {
+   "time": "15:32",
+   "tx": "VA7AEL",
+   "rx": "WA9FIO",
+   "band": 14,
+   "arc": "long",
+   "d_km": 3.52,
+   "truth": "dense",
+   "dev": 1.11
+  },
+  {
+   "time": "15:32",
+   "tx": "WB8SCG",
+   "rx": "K9DZT",
+   "band": 18,
+   "arc": "long",
+   "d_km": 0,
+   "truth": "dense",
+   "dev": 0.13
+  },
+  {
+   "time": "15:32",
+   "tx": "WB8SCG",
+   "rx": "KD0KYA",
+   "band": 18,
+   "arc": "long",
+   "d_km": 1.87,
+   "truth": "dense",
+   "dev": 1.18
+  },
+  {
+   "time": "15:32",
+   "tx": "WU4R",
+   "rx": "KC6WPK",
+   "band": 14,
+   "arc": "long",
+   "d_km": 0,
+   "truth": "dense",
+   "dev": -0.53
+  },
+  {
+   "time": "15:34",
+   "tx": "AI5GL",
+   "rx": "WA5DJJ",
+   "band": 7,
+   "arc": "long",
+   "d_km": 3.03,
+   "truth": "dense",
+   "dev": -0.33
+  },
+  {
+   "time": "15:34",
+   "tx": "G4WLC",
+   "rx": "UNLIS",
+   "band": 10,
+   "arc": "long",
+   "d_km": 3.33,
+   "truth": "dense",
+   "dev": -1.26
+  },
+  {
+   "time": "15:34",
+   "tx": "HS0ZJX",
+   "rx": "RX9O",
+   "band": 14,
+   "arc": "long",
+   "d_km": 0,
+   "truth": "dense",
+   "dev": 0.15
+  },
+  {
+   "time": "15:34",
+   "tx": "K7GXB",
+   "rx": "N2TAO",
+   "band": 21,
+   "arc": "long",
+   "d_km": 0,
+   "truth": "dense",
+   "dev": null
+  },
+  {
+   "time": "15:34",
+   "tx": "KA8YES",
+   "rx": "KX4O",
+   "band": 7,
+   "arc": "long",
+   "d_km": 0,
+   "truth": "dense",
+   "dev": -0.86
+  },
+  {
+   "time": "15:34",
+   "tx": "KA8YES",
+   "rx": "KX4O",
+   "band": 10,
+   "arc": "long",
+   "d_km": 0,
+   "truth": "dense",
+   "dev": -1.42
+  },
+  {
+   "time": "15:34",
+   "tx": "KB3LSX",
+   "rx": "HERMES-LITE",
+   "band": 14,
+   "arc": "long",
+   "d_km": 0,
+   "truth": "dense",
+   "dev": null
+  },
+  {
+   "time": "15:34",
+   "tx": "KC2TER",
+   "rx": "KD2OM",
+   "band": 7,
+   "arc": "long",
+   "d_km": 0,
+   "truth": "dense",
+   "dev": 1.69
+  },
+  {
+   "time": "15:34",
+   "tx": "KC2TER",
+   "rx": "WA2ZKD",
+   "band": 7,
+   "arc": "long",
+   "d_km": 0,
+   "truth": "dense",
+   "dev": 0.23
+  },
+  {
+   "time": "15:34",
+   "tx": "KC3OTC",
+   "rx": "N2AJX",
+   "band": 10,
+   "arc": "long",
+   "d_km": 0,
+   "truth": "dense",
+   "dev": 0.02
+  },
+  {
+   "time": "15:34",
+   "tx": "KE8OLL",
+   "rx": "N4TVC",
+   "band": 10,
+   "arc": "long",
+   "d_km": 0.32,
+   "truth": "dense",
+   "dev": 0.35
+  },
+  {
+   "time": "15:34",
+   "tx": "KN4NBI",
+   "rx": "K9DZT",
+   "band": 14,
+   "arc": "long",
+   "d_km": 0,
+   "truth": "dense",
+   "dev": -1.16
+  },
+  {
+   "time": "15:34",
+   "tx": "KX4DQ",
+   "rx": "KPH",
+   "band": 28,
+   "arc": "long",
+   "d_km": 0,
+   "truth": "dense",
+   "dev": null
+  },
+  {
+   "time": "15:34",
+   "tx": "N0UDM",
+   "rx": "KFS",
+   "band": 14,
+   "arc": "long",
+   "d_km": 0,
+   "truth": "dense",
+   "dev": 0.73
+  },
+  {
+   "time": "15:34",
+   "tx": "N4JJS",
+   "rx": "KA7OEI-1",
+   "band": 21,
+   "arc": "long",
+   "d_km": 3.6,
+   "truth": "dense",
+   "dev": -1.27
+  },
+  {
+   "time": "15:34",
+   "tx": "N8MH",
+   "rx": "KA7OEI-1",
+   "band": 18,
+   "arc": "long",
+   "d_km": 0,
+   "truth": "dense",
+   "dev": null
+  },
+  {
+   "time": "15:34",
+   "tx": "N9NIC",
+   "rx": "W2QL",
+   "band": 21,
+   "arc": "long",
+   "d_km": 0,
+   "truth": "dense",
+   "dev": null
+  },
+  {
+   "time": "15:34",
+   "tx": "ON7KB",
+   "rx": "DE1LON",
+   "band": 10,
+   "arc": "long",
+   "d_km": 3.56,
+   "truth": "dense",
+   "dev": -2.58
+  },
+  {
+   "time": "15:34",
+   "tx": "WA1RAJ",
+   "rx": "WA9WTK",
+   "band": 21,
+   "arc": "long",
+   "d_km": 0,
+   "truth": "dense",
+   "dev": null
+  },
+  {
+   "time": "15:34",
+   "tx": "WF9E",
+   "rx": "W7OWO/2",
+   "band": 21,
+   "arc": "long",
+   "d_km": 0,
+   "truth": "dense",
+   "dev": null
+  },
+  {
+   "time": "15:36",
+   "tx": "EI8KG",
+   "rx": "DB9OH",
+   "band": 14,
+   "arc": "long",
+   "d_km": 0,
+   "truth": "dense",
+   "dev": null
+  },
+  {
+   "time": "15:36",
+   "tx": "KD4EG",
+   "rx": "KL7NA",
+   "band": 14,
+   "arc": "long",
+   "d_km": 0,
+   "truth": "dense",
+   "dev": 0.16
+  },
+  {
+   "time": "15:36",
+   "tx": "KD5LBK",
+   "rx": "WA5DJJ",
+   "band": 14,
+   "arc": "long",
+   "d_km": 0.93,
+   "truth": "dense",
+   "dev": 1.45
+  },
+  {
+   "time": "15:36",
+   "tx": "KE8OLL",
+   "rx": "VE6XP",
+   "band": 14,
+   "arc": "long",
+   "d_km": 0.22,
+   "truth": "dense",
+   "dev": null
+  },
+  {
+   "time": "15:36",
+   "tx": "KK5PY",
+   "rx": "WA4GLH",
+   "band": 14,
+   "arc": "long",
+   "d_km": 0,
+   "truth": "dense",
+   "dev": null
+  },
+  {
+   "time": "15:36",
+   "tx": "KN8DMK",
+   "rx": "KJ6EI/VE7",
+   "band": 18,
+   "arc": "long",
+   "d_km": 0,
+   "truth": "dense",
+   "dev": null
+  },
+  {
+   "time": "15:36",
+   "tx": "KO4GBW",
+   "rx": "KV0S",
+   "band": 14,
+   "arc": "long",
+   "d_km": 1.77,
+   "truth": "dense",
+   "dev": 1.12
+  },
+  {
+   "time": "15:36",
+   "tx": "KO4GBW",
+   "rx": "N6GN/K",
+   "band": 14,
+   "arc": "long",
+   "d_km": 0,
+   "truth": "dense",
+   "dev": -0.12
+  },
+  {
+   "time": "15:36",
+   "tx": "N0BKB",
+   "rx": "KK6PR",
+   "band": 10,
+   "arc": "long",
+   "d_km": 0,
+   "truth": "dense",
+   "dev": 0.44
+  },
+  {
+   "time": "15:36",
+   "tx": "OK2SAM",
+   "rx": "DF1DR",
+   "band": 10,
+   "arc": "long",
+   "d_km": 0.42,
+   "truth": "dense",
+   "dev": -0.02
+  },
+  {
+   "time": "15:36",
+   "tx": "PA3ABK",
+   "rx": "G6UQZ",
+   "band": 7,
+   "arc": "long",
+   "d_km": 3.38,
+   "truth": "dense",
+   "dev": 0.71
+  },
+  {
+   "time": "15:36",
+   "tx": "WA5CB",
+   "rx": "K4COD",
+   "band": 10,
+   "arc": "long",
+   "d_km": 0,
+   "truth": "dense",
+   "dev": -0.4
+  },
+  {
+   "time": "15:36",
+   "tx": "WL7AM",
+   "rx": "K0DEV",
+   "band": 10,
+   "arc": "long",
+   "d_km": 0,
+   "truth": "dense",
+   "dev": -1.39
+  },
+  {
+   "time": "15:38",
+   "tx": "1X3ROM",
+   "rx": "W3ENR",
+   "band": 13,
+   "arc": "long",
+   "d_km": 0,
+   "truth": "dense",
+   "dev": -0.18
+  },
+  {
+   "time": "15:38",
+   "tx": "AI4Y",
+   "rx": "K7NT",
+   "band": 28,
+   "arc": "long",
+   "d_km": 1.36,
+   "truth": "dense",
+   "dev": null
+  },
+  {
+   "time": "15:38",
+   "tx": "EI7II",
+   "rx": "N0CALL",
+   "band": 14,
+   "arc": "long",
+   "d_km": 0,
+   "truth": "dense",
+   "dev": null
+  },
+  {
+   "time": "15:38",
+   "tx": "G0PKT",
+   "rx": "SWL1/JO21",
+   "band": 10,
+   "arc": "long",
+   "d_km": 0.89,
+   "truth": "dense",
+   "dev": -0.08
+  },
+  {
+   "time": "15:38",
+   "tx": "K0KQ",
+   "rx": "WA2N",
+   "band": 21,
+   "arc": "long",
+   "d_km": 1.54,
+   "truth": "dense",
+   "dev": 0.39
+  },
+  {
+   "time": "15:38",
+   "tx": "K1QS",
+   "rx": "AE6RQ",
+   "band": 14,
+   "arc": "long",
+   "d_km": 0,
+   "truth": "dense",
+   "dev": null
+  },
+  {
+   "time": "15:38",
+   "tx": "K1QS",
+   "rx": "DM07SWL",
+   "band": 14,
+   "arc": "long",
+   "d_km": 2.8,
+   "truth": "dense",
+   "dev": null
+  },
+  {
+   "time": "15:38",
+   "tx": "K1QS",
+   "rx": "W6EXT",
+   "band": 14,
+   "arc": "long",
+   "d_km": 0,
+   "truth": "dense",
+   "dev": null
+  },
+  {
+   "time": "15:38",
+   "tx": "K4HAS",
+   "rx": "VE6JY",
+   "band": 14,
+   "arc": "long",
+   "d_km": 0,
+   "truth": "dense",
+   "dev": -0.35
+  },
+  {
+   "time": "15:38",
+   "tx": "KB0VYG",
+   "rx": "WD4ELG",
+   "band": 18,
+   "arc": "long",
+   "d_km": 0,
+   "truth": "dense",
+   "dev": 0.98
+  },
+  {
+   "time": "15:38",
+   "tx": "KD4EG",
+   "rx": "AA7NM",
+   "band": 18,
+   "arc": "long",
+   "d_km": 0,
+   "truth": "dense",
+   "dev": 0.95
+  },
+  {
+   "time": "15:38",
+   "tx": "KE8OLL",
+   "rx": "VE6XP",
+   "band": 18,
+   "arc": "long",
+   "d_km": 1.93,
+   "truth": "dense",
+   "dev": null
+  },
+  {
+   "time": "15:38",
+   "tx": "KO4GBW",
+   "rx": "KA7OEI-1",
+   "band": 18,
+   "arc": "long",
+   "d_km": 0.06,
+   "truth": "dense",
+   "dev": -0.62
+  },
+  {
+   "time": "15:38",
+   "tx": "M7AZV",
+   "rx": "UNLIS",
+   "band": 10,
+   "arc": "long",
+   "d_km": 3.63,
+   "truth": "dense",
+   "dev": -0.55
+  },
+  {
+   "time": "15:38",
+   "tx": "N4JJS",
+   "rx": "N1SRC/7",
+   "band": 28,
+   "arc": "long",
+   "d_km": 0,
+   "truth": "dense",
+   "dev": null
+  },
+  {
+   "time": "15:38",
+   "tx": "VE6DPG",
+   "rx": "KX4O",
+   "band": 28,
+   "arc": "long",
+   "d_km": 2.98,
+   "truth": "dense",
+   "dev": 0.91
+  },
+  {
+   "time": "15:38",
+   "tx": "W0QL",
+   "rx": "WA2N",
+   "band": 14,
+   "arc": "long",
+   "d_km": 0,
+   "truth": "dense",
+   "dev": null
+  },
+  {
+   "time": "15:38",
+   "tx": "W4SWQ",
+   "rx": "KK6PR",
+   "band": 14,
+   "arc": "long",
+   "d_km": 0,
+   "truth": "dense",
+   "dev": 1.36
+  },
+  {
+   "time": "15:38",
+   "tx": "W7SZ",
+   "rx": "N9AWU",
+   "band": 7,
+   "arc": "long",
+   "d_km": 0,
+   "truth": "dense",
+   "dev": -1.57
+  },
+  {
+   "time": "15:38",
+   "tx": "WB0RLJ",
+   "rx": "WD4ELG",
+   "band": 10,
+   "arc": "long",
+   "d_km": 0,
+   "truth": "dense",
+   "dev": -0.59
+  },
+  {
+   "time": "15:38",
+   "tx": "WB8ZLK",
+   "rx": "KN4NBI",
+   "band": 14,
+   "arc": "long",
+   "d_km": 0,
+   "truth": "dense",
+   "dev": 0.72
+  },
+  {
+   "time": "17:22",
+   "tx": "DG5CW",
+   "rx": "DL4ZBE",
+   "band": 3,
+   "arc": "long",
+   "d_km": 0,
+   "truth": "route",
+   "dev": -0.04
+  },
+  {
+   "time": "17:22",
+   "tx": "DL2WB",
+   "rx": "G8NXD",
+   "band": 5,
+   "arc": "long",
+   "d_km": 0.95,
+   "truth": "route",
+   "dev": 0.95
+  },
+  {
+   "time": "17:22",
+   "tx": "DP0POL",
+   "rx": "WV5L",
+   "band": 28,
+   "arc": "long",
+   "d_km": 0,
+   "truth": "route",
+   "dev": 0.97
+  },
+  {
+   "time": "17:22",
+   "tx": "F6KPL",
+   "rx": "F4VTQ",
+   "band": 5,
+   "arc": "long",
+   "d_km": 0.17,
+   "truth": "route",
+   "dev": -1.06
+  },
+  {
+   "time": "17:22",
+   "tx": "K4RHG",
+   "rx": "N4WGY",
+   "band": 14,
+   "arc": "long",
+   "d_km": 0,
+   "truth": "route",
+   "dev": 0.38
+  },
+  {
+   "time": "17:22",
+   "tx": "KG5QFD",
+   "rx": "KFS",
+   "band": 18,
+   "arc": "long",
+   "d_km": 0,
+   "truth": "route",
+   "dev": 0.84
+  },
+  {
+   "time": "17:22",
+   "tx": "KJ5SZ",
+   "rx": "KK6PR",
+   "band": 28,
+   "arc": "long",
+   "d_km": 0,
+   "truth": "route",
+   "dev": 0.14
+  },
+  {
+   "time": "17:22",
+   "tx": "PA2PGU",
+   "rx": "G6UOH",
+   "band": 7,
+   "arc": "long",
+   "d_km": 1.5,
+   "truth": "route",
+   "dev": -0.04
+  },
+  {
+   "time": "17:22",
+   "tx": "W0BX",
+   "rx": "N0RQ",
+   "band": 10,
+   "arc": "long",
+   "d_km": 0,
+   "truth": "route",
+   "dev": null
+  },
+  {
+   "time": "17:22",
+   "tx": "W5NR",
+   "rx": "WB6JHI",
+   "band": 21,
+   "arc": "long",
+   "d_km": 0,
+   "truth": "route",
+   "dev": null
+  },
+  {
+   "time": "17:24",
+   "tx": "F6KPL",
+   "rx": "F4VTQ",
+   "band": 7,
+   "arc": "long",
+   "d_km": 0.19,
+   "truth": "route",
+   "dev": -1.17
+  },
+  {
+   "time": "17:24",
+   "tx": "K6BGP",
+   "rx": "W6REK-66",
+   "band": 7,
+   "arc": "long",
+   "d_km": 0,
+   "truth": "route",
+   "dev": 0.83
+  },
+  {
+   "time": "17:24",
+   "tx": "KA8YES",
+   "rx": "WD4ELG",
+   "band": 7,
+   "arc": "long",
+   "d_km": 0,
+   "truth": "route",
+   "dev": null
+  },
+  {
+   "time": "17:24",
+   "tx": "KA8YES",
+   "rx": "WD4ELG",
+   "band": 10,
+   "arc": "long",
+   "d_km": 0,
+   "truth": "route",
+   "dev": -0.14
+  },
+  {
+   "time": "17:24",
+   "tx": "KB0TNG",
+   "rx": "BV2YD",
+   "band": 10,
+   "arc": "long",
+   "d_km": 0,
+   "truth": "route",
+   "dev": null
+  },
+  {
+   "time": "17:24",
+   "tx": "KB0TNG",
+   "rx": "BV5ON",
+   "band": 10,
+   "arc": "long",
+   "d_km": 0,
+   "truth": "route",
+   "dev": null
+  },
+  {
+   "time": "17:24",
+   "tx": "KB4ZVM",
+   "rx": "KD9CCE",
+   "band": 21,
+   "arc": "long",
+   "d_km": 2.73,
+   "truth": "route",
+   "dev": null
+  },
+  {
+   "time": "17:24",
+   "tx": "M0AIJ",
+   "rx": "DB1NN",
+   "band": 10,
+   "arc": "long",
+   "d_km": 0,
+   "truth": "route",
+   "dev": null
+  },
+  {
+   "time": "17:24",
+   "tx": "VE2CWQ",
+   "rx": "WC2L",
+   "band": 7,
+   "arc": "long",
+   "d_km": 0.05,
+   "truth": "route",
+   "dev": 0.31
+  },
+  {
+   "time": "17:24",
+   "tx": "W0BX",
+   "rx": "KG5ZDA",
+   "band": 21,
+   "arc": "long",
+   "d_km": 0,
+   "truth": "route",
+   "dev": 0.63
+  },
+  {
+   "time": "17:26",
+   "tx": "EI7II",
+   "rx": "2E0PYB",
+   "band": 7,
+   "arc": "long",
+   "d_km": 3.56,
+   "truth": "route",
+   "dev": -0.1
+  },
+  {
+   "time": "17:26",
+   "tx": "G4USI/W",
+   "rx": "DL4RU",
+   "band": 14,
+   "arc": "long",
+   "d_km": 0.66,
+   "truth": "route",
+   "dev": null
+  },
+  {
+   "time": "17:26",
+   "tx": "HS0AC",
+   "rx": "9M4BQC-RX",
+   "band": 7,
+   "arc": "long",
+   "d_km": 0,
+   "truth": "route",
+   "dev": 0.66
+  },
+  {
+   "time": "17:26",
+   "tx": "KG4WVL",
+   "rx": "K1RAH/C",
+   "band": 7,
+   "arc": "long",
+   "d_km": 0,
+   "truth": "route",
+   "dev": null
+  },
+  {
+   "time": "17:26",
+   "tx": "KG5QFD",
+   "rx": "KPH",
+   "band": 24,
+   "arc": "long",
+   "d_km": 0,
+   "truth": "route",
+   "dev": -1.48
+  },
+  {
+   "time": "17:26",
+   "tx": "KJ5SZ",
+   "rx": "HERMES-LITE",
+   "band": 28,
+   "arc": "long",
+   "d_km": 0,
+   "truth": "route",
+   "dev": -1.19
+  },
+  {
+   "time": "17:26",
+   "tx": "Q1QQQ",
+   "rx": "KPH",
+   "band": 10,
+   "arc": "long",
+   "d_km": 0,
+   "truth": "route",
+   "dev": 0.05
+  },
+  {
+   "time": "17:26",
+   "tx": "Q3QQQ",
+   "rx": "KPH",
+   "band": 10,
+   "arc": "long",
+   "d_km": 0,
+   "truth": "route",
+   "dev": -0.09
+  },
+  {
+   "time": "18:32",
+   "tx": "AF7XZ",
+   "rx": "KFS",
+   "band": 14,
+   "arc": "long",
+   "d_km": 0,
+   "truth": "route",
+   "dev": 0.15
+  },
+  {
+   "time": "18:32",
+   "tx": "G0VCA",
+   "rx": "DF1DR",
+   "band": 3,
+   "arc": "long",
+   "d_km": 1.27,
+   "truth": "route",
+   "dev": 1.41
+  },
+  {
+   "time": "18:32",
+   "tx": "K1RAB",
+   "rx": "KFS",
+   "band": 18,
+   "arc": "long",
+   "d_km": 0,
+   "truth": "route",
+   "dev": 1.55
+  },
+  {
+   "time": "18:32",
+   "tx": "K1RAB",
+   "rx": "WB6JHI",
+   "band": 18,
+   "arc": "long",
+   "d_km": 0,
+   "truth": "route",
+   "dev": null
+  },
+  {
+   "time": "18:32",
+   "tx": "KC5MO",
+   "rx": "HP1COO",
+   "band": 18,
+   "arc": "long",
+   "d_km": 0,
+   "truth": "route",
+   "dev": 2.16
+  },
+  {
+   "time": "18:32",
+   "tx": "N5ATH",
+   "rx": "KA7OEI-1",
+   "band": 18,
+   "arc": "long",
+   "d_km": 2.57,
+   "truth": "route",
+   "dev": -0.09
+  },
+  {
+   "time": "18:34",
+   "tx": "AG7YY",
+   "rx": "KE5ZBG",
+   "band": 21,
+   "arc": "long",
+   "d_km": 1.13,
+   "truth": "route",
+   "dev": -1.15
+  },
+  {
+   "time": "18:34",
+   "tx": "M3SXA",
+   "rx": "YO8STB",
+   "band": 14,
+   "arc": "long",
+   "d_km": 1.52,
+   "truth": "route",
+   "dev": null
+  },
+  {
+   "time": "18:34",
+   "tx": "N4NVG",
+   "rx": "K1RA-4",
+   "band": 10,
+   "arc": "long",
+   "d_km": 1.54,
+   "truth": "route",
+   "dev": 1.27
+  },
+  {
+   "time": "18:34",
+   "tx": "N4NVG",
+   "rx": "K1RA-PI",
+   "band": 10,
+   "arc": "long",
+   "d_km": 1.54,
+   "truth": "route",
+   "dev": 1.27
+  },
+  {
+   "time": "18:34",
+   "tx": "N4NVG",
+   "rx": "KX4O",
+   "band": 10,
+   "arc": "long",
+   "d_km": 0,
+   "truth": "route",
+   "dev": 0.72
+  },
+  {
+   "time": "18:36",
+   "tx": "AG0X",
+   "rx": "WA3TTS",
+   "band": 14,
+   "arc": "long",
+   "d_km": 0,
+   "truth": "route",
+   "dev": 2.16
+  },
+  {
+   "time": "18:36",
+   "tx": "KC9GWK",
+   "rx": "KA7OEI-1",
+   "band": 10,
+   "arc": "long",
+   "d_km": 0,
+   "truth": "route",
+   "dev": 0.3
+  },
+  {
+   "time": "18:36",
+   "tx": "N4NVG",
+   "rx": "N2HQI",
+   "band": 14,
+   "arc": "long",
+   "d_km": 2.01,
+   "truth": "route",
+   "dev": 0.36
+  },
+  {
+   "time": "18:36",
+   "tx": "N6KOG",
+   "rx": "WB5DYG",
+   "band": 28,
+   "arc": "long",
+   "d_km": 0,
+   "truth": "route",
+   "dev": null
+  },
+  {
+   "time": "18:36",
+   "tx": "PE0FKO",
+   "rx": "2E0DSS",
+   "band": 7,
+   "arc": "long",
+   "d_km": 3,
+   "truth": "route",
+   "dev": null
+  },
+  {
+   "time": "18:36",
+   "tx": "W5MWI",
+   "rx": "KK6PR",
+   "band": 14,
+   "arc": "long",
+   "d_km": 0,
+   "truth": "route",
+   "dev": -0.4
+  },
+  {
+   "time": "18:36",
+   "tx": "W7GW",
+   "rx": "N4WGY",
+   "band": 14,
+   "arc": "long",
+   "d_km": 0,
+   "truth": "route",
+   "dev": 0.2
+  },
+  {
+   "time": "18:38",
+   "tx": "AF7XZ",
+   "rx": "KF6ZEO",
+   "band": 18,
+   "arc": "long",
+   "d_km": 0,
+   "truth": "route",
+   "dev": -1.37
+  },
+  {
+   "time": "18:38",
+   "tx": "K4EH",
+   "rx": "KX4AZ/T",
+   "band": 10,
+   "arc": "long",
+   "d_km": 0,
+   "truth": "route",
+   "dev": 0.17
+  },
+  {
+   "time": "18:38",
+   "tx": "K4RHG",
+   "rx": "KD2CLR",
+   "band": 14,
+   "arc": "long",
+   "d_km": 0,
+   "truth": "route",
+   "dev": -1.71
+  },
+  {
+   "time": "18:38",
+   "tx": "K4RHG",
+   "rx": "KD2OM",
+   "band": 14,
+   "arc": "long",
+   "d_km": 0,
+   "truth": "route",
+   "dev": -2.11
+  },
+  {
+   "time": "18:38",
+   "tx": "K4RHG",
+   "rx": "WA2ZKD",
+   "band": 14,
+   "arc": "long",
+   "d_km": 1.9,
+   "truth": "route",
+   "dev": -1.92
+  },
+  {
+   "time": "18:38",
+   "tx": "KJ5SZ",
+   "rx": "VE6KDX",
+   "band": 28,
+   "arc": "long",
+   "d_km": 0,
+   "truth": "route",
+   "dev": -1.2
+  },
+  {
+   "time": "18:38",
+   "tx": "KK6BXO",
+   "rx": "N5XXN",
+   "band": 21,
+   "arc": "long",
+   "d_km": 0,
+   "truth": "route",
+   "dev": -0.57
+  },
+  {
+   "time": "18:38",
+   "tx": "VK3CYD",
+   "rx": "ZL4CAT",
+   "band": 7,
+   "arc": "long",
+   "d_km": 0.63,
+   "truth": "route",
+   "dev": -1.93
+  },
+  {
+   "time": "18:38",
+   "tx": "W5NR",
+   "rx": "VA7SL",
+   "band": 14,
+   "arc": "long",
+   "d_km": 1.92,
+   "truth": "route",
+   "dev": 0
+  },
+  {
+   "time": "18:38",
+   "tx": "W7YG",
+   "rx": "VE3PRO",
+   "band": 14,
+   "arc": "long",
+   "d_km": 1.33,
+   "truth": "route",
+   "dev": 0.03
+  },
+  {
+   "time": "18:38",
+   "tx": "WA5CB",
+   "rx": "VE7IRN",
+   "band": 14,
+   "arc": "long",
+   "d_km": 0,
+   "truth": "route",
+   "dev": -2.05
+  }
+ ],
+ "note": "Trimmed from audit.js output: the authors own columns (deviation, proximity, phase, ROC flags other than present < 1 nmi) are left out; their table is linked in RESULTS-QTR901.md."
+}
